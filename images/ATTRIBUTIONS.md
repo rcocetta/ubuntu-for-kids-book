@@ -52,7 +52,7 @@ Screenshots of other Linux distributions in Appendix C, resized from Wikimedia C
 - `screenshots/appendix-c-pop-os.jpg`: [COSMIC Epoch 1.0.0 alpha with apps](https://commons.wikimedia.org/wiki/File:COSMIC_Epoch_1.0.0_alpha_with_apps.png) by System76, GPLv3
 - `screenshots/appendix-c-zorin-os.jpg`: [ZorinOS-18-Core](https://commons.wikimedia.org/wiki/File:ZorinOS-18-Core.png) by ZoraFlottant, CC0
 
-**Source still to be confirmed:** `chapter01-ram-stick.png`, `chapter01-storage-drives.png`, `chapter01-monitor-speakers.png`
+**Free to use (confirmed by the author):** `chapter01-ram-stick.png`, `chapter01-storage-drives.png`, `chapter01-monitor-speakers.png`
 
 ## Adding New Images
 

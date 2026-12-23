@@ -1,6 +1,6 @@
 # Screenshot Completion Checklist 📋
 
-Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
+Track your progress capturing all 68 screenshots for "Ubuntu for Kids"
 
 **Legend:**
 - 🖐️ = Manual screenshot
@@ -12,7 +12,7 @@ Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
 
 ## Progress Overview
 
-**Total**: 68 / 69 screenshots (99%)
+**Total**: 68 / 68 screenshots (100%) ✅ COMPLETE!
 
 **By Chapter:**
 - Chapter 1: 5 / 5 (100%) ✅ COMPLETE!
@@ -20,7 +20,7 @@ Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
 - Chapter 3: 6 / 6 (100%) ✅ COMPLETE!
 - Chapter 4: 12 / 12 (100%) ✅ COMPLETE!
 - Chapter 5: 5 / 5 (100%) ✅ COMPLETE!
-- Chapter 6: 10 / 11 (91%) ⏳ Bluetooth remaining
+- Chapter 6: 10 / 10 (100%) ✅ COMPLETE!
 - Chapter 7: 5 / 5 (100%) ✅ COMPLETE!
 - Chapter 8: 5 / 5 (100%) ✅ COMPLETE!
 - Appendix A: 2 / 2 (100%) ✅ COMPLETE!
@@ -107,7 +107,7 @@ Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
 
 ## Chapter 6: Customizing Ubuntu 🎨
 
-**Progress: 10 / 11 (91%)** ⏳ Bluetooth remaining
+**Progress: 10 / 10 (100%)** ✅ COMPLETE!
 
 - ✅ 🖐️ `chapter06-background-settings.png` - Settings > Appearance > Background
 - ✅ 🖐️ `chapter06-wallpapers.png` - Wallpaper selection grid
@@ -116,7 +116,6 @@ Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
 - ✅ 🖐️ `chapter06-display-settings.png` - Settings > Displays
 - ✅ 🖐️ `chapter06-sound-settings.png` - Settings > Sound
 - ✅ 🖐️ `chapter06-gnome-tweaks.png` - GNOME Tweaks interface
-- ⬜ 🖐️ `chapter06-bluetooth.png` - Settings > Bluetooth
 - ✅ 🖐️ `chapter06-device-name.png` - Settings > About (device name visible)
 - ✅ 🖐️ `chapter06-profile-picture.png` - User profile picture selector
 - ✅ 🖐️ `chapter06-keyboard-shortcuts.png` - Settings > Keyboard > Shortcuts
@@ -157,12 +156,6 @@ As you add screenshots to `screenshots_archive/`, I will:
 2. Replace placeholders in the chapter markdown
 3. Mark items ✅ in this checklist
 4. Update progress counters
-
----
-
-## Notes & Issues 📌
-
-- Chapter 06: `chapter06-bluetooth.png` needs a computer with Bluetooth
 
 ---
 

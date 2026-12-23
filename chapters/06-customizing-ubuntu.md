@@ -202,8 +202,6 @@ Then open Tweaks from Applications.
 
 Got wireless headphones, a mouse, or a keyboard? Let's connect them!
 
-![Screenshot Placeholder: Bluetooth settings]
-
 **Pairing Bluetooth devices:**
 
 1. Turn on your Bluetooth device
