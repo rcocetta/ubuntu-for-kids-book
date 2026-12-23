@@ -10,7 +10,7 @@ Plus, it's FUN to see your favorite colors 🌈, pictures 📸, and settings ⚙
 
 ## Changing Your Desktop Background 🖼️
 
-![Screenshot Placeholder: Desktop background settings]
+![Appearance settings with style, color and background choices](../images/screenshots/chapter06-background-settings.png)
 
 Your **wallpaper** (background image) is the first thing you see! 👀 Let's make it AWESOME! 🌟
 
@@ -29,7 +29,7 @@ Your **wallpaper** (background image) is the first thing you see! 👀 Let's mak
 3. Click "Appearance" 🎨
 4. Choose a wallpaper 🖼️
 
-![Screenshot Placeholder: Wallpaper selection screen]
+![Grid of built-in Ubuntu wallpapers](../images/screenshots/chapter06-wallpapers.png)
 
 **Where to find cool wallpapers:** 🔍
 
@@ -46,7 +46,7 @@ Change your wallpaper to:
 
 ## Light Mode vs Dark Mode ☀️🌙
 
-![Screenshot Placeholder: Light and dark mode comparison]
+![The same settings window in light mode and dark mode, side by side](../images/screenshots/chapter06-light-dark-mode.png)
 
 **Dark mode** 🌑 makes everything darker - easier on your eyes 👀, especially at night! 🌙 (Plus it looks super cool and techy! 😎)
 
@@ -54,7 +54,7 @@ Change your wallpaper to:
 
 1. Open Settings ⚙️
 2. Click "Appearance" 🎨
-3. Choose "Light" ☀️ or "Dark" 🌙 under "Style"
+3. Choose "Default" ☀️ (that's light mode!) or "Dark" 🌙 under "Style"
 
 **Try both!** 🎭 Some people LOVE dark mode 🖤, others prefer light mode 🤍. There's no right answer! Pick what feels good to YOUR eyes! 👀✨
 
@@ -64,10 +64,10 @@ Want to make Ubuntu your favorite color?
 
 1. Open Settings
 2. Go to "Appearance"
-3. Look for "Accent Color"
+3. Look for the row of dots called "Color"
 4. Pick a color you like!
 
-![Screenshot Placeholder: Accent color options]
+![Style and accent color choices in Appearance settings](../images/screenshots/chapter06-accent-colors.png)
 
 This changes:
 - Highlights and selections
@@ -102,7 +102,7 @@ Resolution is how many pixels (dots) fit on your screen. Higher = sharper!
 2. Choose "Resolution"
 3. Pick one that looks good (usually the highest one)
 
-![Screenshot Placeholder: Display settings]
+![Displays settings with resolution, scale and Night Light](../images/screenshots/chapter06-display-settings.png)
 
 ### Night Light
 
@@ -142,7 +142,7 @@ Ubuntu plays sounds when you:
 3. Choose a different sound
 4. Or turn them off if they're annoying
 
-![Screenshot Placeholder: Sound settings]
+![Sound settings with output device and volume sliders](../images/screenshots/chapter06-sound-settings.png)
 
 ## Customizing the Dock
 
@@ -152,14 +152,14 @@ The **Dock** (the bar on the left with your favorite apps) can be customized!
 
 1. Open the app you want to add
 2. Right-click its icon in the Dock
-3. Choose "Add to Favorites"
+3. Choose "Pin to Dash"
 
 Now it stays in the Dock even when closed!
 
 ### Removing Apps from the Dock
 
 1. Right-click the icon
-2. Choose "Remove from Favorites"
+2. Choose "Unpin"
 
 ### Rearranging Icons
 
@@ -177,20 +177,26 @@ Organize your Dock:
 
 Want more control?
 
-**Install GNOME Tweaks** (we learned how in Chapter 5!):
+1. Open Settings
+2. Click "Ubuntu Desktop"
+3. Look for the "Dock" section
 
-1. Open Software Center
-2. Search for "GNOME Tweaks"
-3. Install it
-4. Open Tweaks from Applications
+There you can:
+- Move the Dock to the bottom ("Position on Screen")
+- Make icons bigger or smaller ("Icon Size")
+- Hide the Dock automatically ("Auto-hide the Dock")
 
-In Tweaks, you can:
-- Move the Dock to the bottom
-- Make icons bigger or smaller
-- Hide the Dock automatically
-- And much more!
+### GNOME Tweaks: Even More Options
 
-![Screenshot Placeholder: GNOME Tweaks]
+**GNOME Tweaks** is an extra app with settings for fonts, windows, and more. Install it with the Terminal command you learned in Chapter 5:
+
+```bash
+sudo apt install gnome-tweaks
+```
+
+Then open Tweaks from Applications.
+
+![GNOME Tweaks app showing the Fonts page](../images/screenshots/chapter06-gnome-tweaks.png)
 
 ## Connecting Bluetooth Devices
 
@@ -223,7 +229,7 @@ Your computer has a name! Let's see it and change it:
 2. Look for "Device Name"
 3. Click on it to change it
 
-![Screenshot Placeholder: Device name setting]
+![About page with the Device Name box at the top](../images/screenshots/chapter06-device-name.png)
 
 Pick something cool like:
 - "DragonComputer"
@@ -237,12 +243,12 @@ Pick something cool like:
 
 Change the picture that represents you!
 
-1. Settings > Users
+1. Settings > System > Users
 2. Click on your profile picture circle
 3. Choose from the built-in pictures, or...
 4. Click "Select a file" to use your own photo
 
-![Screenshot Placeholder: User profile picture selector]
+![Profile picture choices on the Users page](../images/screenshots/chapter06-profile-picture.png)
 
 **Ideas:**
 - A photo of yourself
@@ -295,8 +301,8 @@ Should your computer go to sleep automatically?
 - `Ctrl + S` = Save
 
 **Screenshots:**
-- `PrtScn` = Screenshot of whole screen
-- `Shift + PrtScn` = Screenshot of selected area
+- `PrtScn` = Open the screenshot tool (pick an area, a window, or the whole screen)
+- `Shift + PrtScn` = Screenshot of whole screen right away
 - `Alt + PrtScn` = Screenshot of current window
 
 **Browser:**
@@ -319,7 +325,7 @@ Want to make your own shortcuts? You can!
 4. Click on any command to change its shortcut
 5. Or click "+" to add a new custom shortcut
 
-![Screenshot Placeholder: Keyboard shortcuts]
+![Keyboard Shortcuts window with a list of categories](../images/screenshots/chapter06-keyboard-shortcuts.png)
 
 ## Making Ubuntu Truly Yours
 

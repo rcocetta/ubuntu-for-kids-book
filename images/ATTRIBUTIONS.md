@@ -22,9 +22,9 @@ The following SVG diagrams were created specifically for this book and are licen
 - **Note:** Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.
 - **Usage:** Educational, non-commercial use in accordance with CC BY-SA 3.0
 
-## Screenshots (To Be Added)
+## Screenshots
 
-All Ubuntu, GNOME, and open-source application screenshots will be taken from actual Ubuntu systems or sourced from Wikimedia Commons with proper attribution.
+All Ubuntu, GNOME, and open-source application screenshots are taken from actual Ubuntu systems or sourced from Wikimedia Commons with proper attribution.
 
 **Open source software screenshots include:**
 - Ubuntu Desktop (GPL)
@@ -33,22 +33,19 @@ All Ubuntu, GNOME, and open-source application screenshots will be taken from ac
 - GIMP (GPL)
 - Files/Nautilus (GPL)
 - GNOME Terminal (GPL)
-- Ubuntu Software Center (GPL)
+- Ubuntu App Center (GPL)
 
 Screenshots of GPL-licensed software are permitted under fair use for educational purposes and to illustrate the software's functionality.
 
-## Hardware Photos (Planned)
+## Photos
 
-When hardware photos are added, they will be sourced from:
-- Wikimedia Commons (CC BY, CC BY-SA, or CC0)
-- Pixabay (CC0)
-- Pexels (CC0)
+These photos keep their own licenses. The book's NonCommercial license does not apply to them.
 
-Each will be individually attributed here with:
-- Filename
-- Source URL
-- License
-- Author (if required)
+- `screenshots/chapter01-cpu-diagram.png`: [2023 Intel Core i7 12700KF (4)](https://commons.wikimedia.org/wiki/File:2023_Intel_Core_i7_12700KF_(4).jpg) by Jacek Halicki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `screenshots/chapter01-keyboard-mouse.png`: [Wireless computer keyboard with mouse an USB receiver](https://commons.wikimedia.org/wiki/File:Wireless_computer_keyboard_with_mouse_an_USB_receiver.jpg) by Andreas Schwarzkopf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Galaxy photo shown in `chapter02-image-viewer.png` and `chapter04-openshot-timeline.png`: [Stars Galaxy Rocky Mountain (Unsplash)](https://commons.wikimedia.org/wiki/File:Stars_Galaxy_Rocky_Mountain_(Unsplash).jpg) by Jeremy Thomas, CC0
+
+**Source still to be confirmed:** `chapter01-ram-stick.png`, `chapter01-storage-drives.png`, `chapter01-monitor-speakers.png`
 
 ## Adding New Images
 
@@ -88,4 +85,4 @@ If unsure about an image's license or compatibility, refer to:
 ---
 
 *This attributions file is maintained as part of the Ubuntu for Kids book project.*
-*Last updated: February 12, 2026*
+*Last updated: December 23, 2026*

@@ -8,6 +8,8 @@ This glossary defines all the technical terms used in this book. Terms are organ
 
 **APT (Advanced Package Tool):** The command-line tool for installing, updating, and removing software on Ubuntu. Example: `sudo apt install firefox`
 
+**App Center:** Ubuntu's app store for finding, installing, and managing programs.
+
 **Application (App):** A program you use to do something. Examples: Firefox (web browser), Calculator, LibreOffice (word processor).
 
 **Application Menu:** The menu showing all installed programs. Click the grid of 9 dots to open it.
@@ -238,7 +240,7 @@ This glossary defines all the technical terms used in this book. Terms are organ
 
 ## S
 
-**Screenshot:** A picture of what's on your screen. Press PrtScn to take one.
+**Screenshot:** A picture of what's on your screen. Press PrtScn to open the screenshot tool.
 
 **Search Engine:** A website that helps you find things on the Internet. Examples: Google, DuckDuckGo, Bing.
 
@@ -249,8 +251,6 @@ This glossary defines all the technical terms used in this book. Terms are organ
 **Shortcut:** See Keyboard Shortcut.
 
 **Software:** Programs and applications that run on your computer. Opposite of hardware.
-
-**Software Center:** Ubuntu's app store for finding, installing, and managing programs.
 
 **Source Code:** Human-readable instructions that programmers write. Computers convert it to machine code to run.
 
@@ -374,4 +374,4 @@ This glossary defines all the technical terms used in this book. Terms are organ
 
 **Remember:** If you see an unfamiliar term, come back to this glossary!
 
-[Back to Appendix C](c-other-distros.md) | [Back to Table of Contents](../TABLE_OF_CONTENTS.md)
+[Back to Appendix C](c-other-distros.md) | [Back to Table of Contents](../README.md)

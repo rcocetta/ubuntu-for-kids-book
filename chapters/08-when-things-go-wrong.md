@@ -37,7 +37,7 @@ Let's look at problems you're likely to face and how to solve them.
 
 ### Problem 1: The Internet Isn't Working
 
-![Screenshot Placeholder: Network icon showing no connection]
+![System menu with Wi-Fi on but not connected to a network](../images/screenshots/chapter08-no-wifi.png)
 
 **Symptoms:**
 - Websites won't load
@@ -77,7 +77,7 @@ Sometimes this is all it takes!
 
 ### Problem 2: A Program Won't Open or Keeps Crashing
 
-![Screenshot Placeholder: Error dialog]
+![Error message saying a file could not be displayed](../images/screenshots/chapter08-error-dialog.png)
 
 **Symptoms:**
 - Program won't start
@@ -92,7 +92,7 @@ Sometimes this is all it takes!
 - Open the program again
 
 **Step 2: Force quit if it's frozen**
-1. Press `Ctrl + Alt + Delete` or open System Monitor
+1. Open System Monitor (search for it in Applications) and click "Processes"
 2. Find the frozen program
 3. Click "End Process"
 4. Try opening it again
@@ -101,13 +101,13 @@ Sometimes this is all it takes!
 This fixes more problems than you'd think!
 
 **Step 4: Check for updates**
-1. Open Ubuntu Software Center
-2. Click "Updates"
+1. Open the App Center
+2. Click "Manage"
 3. Install any available updates
 4. Try the program again
 
 **Step 5: Reinstall the program**
-1. Remove the program (Software Center > Installed > Remove)
+1. Remove the program (find it in the App Center and choose Uninstall)
 2. Restart your computer
 3. Install the program again
 4. Try it again
@@ -120,7 +120,7 @@ Maybe your computer is running out of memory:
 3. If they're at 100%, close some programs
 4. Try your program again
 
-![Screenshot Placeholder: System Monitor showing resources]
+![System Monitor showing CPU, memory and network use](../images/screenshots/chapter08-system-monitor.png)
 
 ### Problem 3: The Computer Is Really Slow
 
@@ -132,7 +132,7 @@ Maybe your computer is running out of memory:
 **Solutions to try:**
 
 **Step 1: Close unnecessary programs**
-1. Look at the top bar - see what's running
+1. Look at the Dock - see what's running
 2. Close programs you're not using
 3. Some programs keep running in the background
 
@@ -186,7 +186,7 @@ This scans for viruses and malware.
 3. Make sure the right output device is selected
 4. Try adjusting the volume slider
 
-![Screenshot Placeholder: Sound settings]
+![Sound settings with output device and volume sliders](../images/screenshots/chapter06-sound-settings.png)
 
 **Step 3: Test with different programs**
 - Try playing sound in different programs
@@ -228,7 +228,7 @@ Use arrow keys to navigate, M to unmute. Press Esc to exit.
 - Select the program you want
 - Check "Set as default" to always use that program
 
-![Screenshot Placeholder: Open With dialog]
+![Window for choosing which app opens a file](../images/screenshots/chapter08-open-with.png)
 
 **Step 4: File might be corrupted**
 - Try opening a different file
@@ -389,7 +389,7 @@ Sometimes you need human help. That's okay! Here's when and how to ask:
 
 **Example good help request:**
 
-"I'm trying to install SuperTux on Ubuntu 24.04 using the Software Center, but I get an error that says 'Package has unmet dependencies.' I already ran 'sudo apt update' and restarted my computer. What should I try next?"
+"I'm trying to install SuperTux on Ubuntu 24.04 using the App Center, but I get an error that says 'Package has unmet dependencies.' I already ran 'sudo apt update' and restarted my computer. What should I try next?"
 
 **Example bad help request:**
 
@@ -421,7 +421,7 @@ The first one gives people the information they need to help you. The second one
 
 **5. Don't install random stuff**
 - Only install software from trusted sources
-- Ubuntu Software Center is safe
+- Ubuntu's App Center is safe
 
 **6. Keep backups**
 - Copy important files to USB drive or cloud

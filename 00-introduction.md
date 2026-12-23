@@ -48,10 +48,12 @@ Most importantly, Ubuntu treats you like the boss of your computer. It doesn't h
 
 Each chapter will teach you something new. At the end of each chapter, you'll have completed a project or learned a new skill. You'll see:
 
-![Screenshot Placeholder] - Pictures showing you exactly what to do
+**Screenshots** - Pictures showing you exactly what to do
 **Try This!** - Hands-on activities to practice
 **What You Learned** - A quick summary of your new skills
 **Challenge** - Extra activities if you want to explore more
+
+This edition was written for **Ubuntu 24.04 LTS**. If your computer has a different version, some apps and menus may look a little different.
 
 You don't have to read this book in order. If you want to jump straight to "Installing Software" or "The Terminal," go for it! But if you're just starting out, reading from the beginning will help things make more sense.
 
