@@ -109,8 +109,6 @@ You'll see two options:
 3. Choose your keyboard layout
 4. Click "Continue"
 
-![Screenshot Placeholder: Language selection]
-
 ### Step 4: Updates and Software
 
 Choose what to install:

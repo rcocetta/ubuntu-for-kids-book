@@ -1,6 +1,6 @@
 # Screenshot Completion Checklist 📋
 
-Track your progress capturing all 70 screenshots for "Ubuntu for Kids"
+Track your progress capturing all 69 screenshots for "Ubuntu for Kids"
 
 **Legend:**
 - 🖐️ = Manual screenshot
@@ -12,7 +12,7 @@ Track your progress capturing all 70 screenshots for "Ubuntu for Kids"
 
 ## Progress Overview
 
-**Total**: 68 / 70 screenshots (97%)
+**Total**: 68 / 69 screenshots (99%)
 
 **By Chapter:**
 - Chapter 1: 5 / 5 (100%) ✅ COMPLETE!
@@ -23,7 +23,7 @@ Track your progress capturing all 70 screenshots for "Ubuntu for Kids"
 - Chapter 6: 10 / 11 (91%) ⏳ Bluetooth remaining
 - Chapter 7: 5 / 5 (100%) ✅ COMPLETE!
 - Chapter 8: 5 / 5 (100%) ✅ COMPLETE!
-- Appendix A: 2 / 3 (language selection remaining)
+- Appendix A: 2 / 2 (100%) ✅ COMPLETE!
 - Appendix C: 4 / 4 (100%) ✅ COMPLETE!
 
 ---
