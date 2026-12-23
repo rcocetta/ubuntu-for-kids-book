@@ -77,7 +77,9 @@ You need to put Ubuntu on a USB drive so you can install it.
 4. Choose "Boot from USB" or your USB drive name
 5. Wait for Ubuntu to load
 
-![Screenshot Placeholder: Boot menu]
+![A simple boot menu listing the devices a computer can start from](../images/screenshots/appendix-a-boot-menu.png)
+
+*This boot menu comes from a virtual machine. Yours will look different and should list your USB drive.*
 
 ### Step 2: Try or Install?
 

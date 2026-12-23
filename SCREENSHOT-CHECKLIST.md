@@ -12,7 +12,7 @@ Track your progress capturing all 70 screenshots for "Ubuntu for Kids"
 
 ## Progress Overview
 
-**Total**: 63 / 70 screenshots (90%)
+**Total**: 68 / 70 screenshots (97%)
 
 **By Chapter:**
 - Chapter 1: 5 / 5 (100%) ✅ COMPLETE!
@@ -23,8 +23,8 @@ Track your progress capturing all 70 screenshots for "Ubuntu for Kids"
 - Chapter 6: 10 / 11 (91%) ⏳ Bluetooth remaining
 - Chapter 7: 5 / 5 (100%) ✅ COMPLETE!
 - Chapter 8: 5 / 5 (100%) ✅ COMPLETE!
-- Appendix A: 1 / 3 (boot menu and language selection remaining)
-- Appendix C: 0 / 4 (Linux Mint, elementary OS, Pop!_OS, Zorin OS)
+- Appendix A: 2 / 3 (language selection remaining)
+- Appendix C: 4 / 4 (100%) ✅ COMPLETE!
 
 ---
 

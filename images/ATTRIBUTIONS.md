@@ -45,6 +45,13 @@ These photos keep their own licenses. The book's NonCommercial license does not 
 - `screenshots/chapter01-keyboard-mouse.png`: [Wireless computer keyboard with mouse an USB receiver](https://commons.wikimedia.org/wiki/File:Wireless_computer_keyboard_with_mouse_an_USB_receiver.jpg) by Andreas Schwarzkopf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - Galaxy photo shown in `chapter02-image-viewer.png` and `chapter04-openshot-timeline.png`: [Stars Galaxy Rocky Mountain (Unsplash)](https://commons.wikimedia.org/wiki/File:Stars_Galaxy_Rocky_Mountain_(Unsplash).jpg) by Jeremy Thomas, CC0
 
+Screenshots of other Linux distributions in Appendix C, resized from Wikimedia Commons:
+
+- `screenshots/appendix-c-linux-mint.jpg`: [LinuxMint22-Wilma-English](https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English.png), uploaded by Mipinggrey, GPL
+- `screenshots/appendix-c-elementary-os.jpg`: [Elementary OS 8.0 menu 1](https://commons.wikimedia.org/wiki/File:Elementary_OS_8.0_menu_1_-_English.png) by elementary, Inc., GPLv3
+- `screenshots/appendix-c-pop-os.jpg`: [COSMIC Epoch 1.0.0 alpha with apps](https://commons.wikimedia.org/wiki/File:COSMIC_Epoch_1.0.0_alpha_with_apps.png) by System76, GPLv3
+- `screenshots/appendix-c-zorin-os.jpg`: [ZorinOS-18-Core](https://commons.wikimedia.org/wiki/File:ZorinOS-18-Core.png) by ZoraFlottant, CC0
+
 **Source still to be confirmed:** `chapter01-ram-stick.png`, `chapter01-storage-drives.png`, `chapter01-monitor-speakers.png`
 
 ## Adding New Images
