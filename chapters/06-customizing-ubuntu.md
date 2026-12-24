@@ -20,7 +20,7 @@ Your **wallpaper** (background image) is the first thing you see! 👀 Let's mak
 2. Choose "Change Background" 🎨
 3. Pick from the built-in options 📚, or...
 4. Click "Add Picture" 📸 to use your own photo!
-5. Click "Select" ✅ when you find one you like!
+5. Click "Open" ✅ when you find one you like!
 
 **Method 2: Settings Menu** ⚙️ (Full control!)
 
@@ -64,7 +64,7 @@ Want to make Ubuntu your favorite color?
 
 1. Open Settings
 2. Go to "Appearance"
-3. Look for the row of dots called "Color"
+3. Look for the row of dots called "Accent Color"
 4. Pick a color you like!
 
 ![Style and accent color choices in Appearance settings](../images/screenshots/chapter06-accent-colors.png)
@@ -88,10 +88,6 @@ This changes:
 - Click the power icon (top-right)
 - Use the brightness slider
 
-**Settings method:**
-1. Settings > Power
-2. Adjust "Screen Brightness"
-
 **Tip:** Dim the screen to save battery, brighten it in sunlight!
 
 ### Screen Resolution
@@ -109,7 +105,7 @@ Resolution is how many pixels (dots) fit on your screen. Higher = sharper!
 **Night Light** makes your screen warmer (more orange) at night to help you sleep better.
 
 1. Settings > Displays
-2. Turn on "Night Light"
+2. Click "Night Light" and turn it on
 3. Set the schedule (sunset to sunrise is good)
 
 **Why this helps:** Blue light from screens can make it harder to fall asleep. Night Light reduces blue light at night.
