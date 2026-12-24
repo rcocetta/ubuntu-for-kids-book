@@ -150,7 +150,7 @@ Most new laptops use SSDs because they're SO much faster. It's the difference be
 
 Let's check what kind of storage you have and see how much space you're using:
 
-1. Click "Show Applications" (the Ubuntu logo)
+1. Click "Show Apps" (the Ubuntu logo)
 2. Type "Disks" and open it
 3. You'll see your storage listed!
 

@@ -34,7 +34,7 @@ Click on different things in the top bar:
 
 ![Applications menu showing available programs in a grid](../images/screenshots/chapter02-applications-menu.png)
 
-Click the Ubuntu logo (the orange circle with three white dots) at the bottom-left - it might say "Show Applications" when you hover over it. This opens your **Applications Menu** - it's like a giant toy box 🧸 where all your programs live!
+Click the Ubuntu logo (the white circle with three dots) at the bottom-left - it might say "Show Apps" when you hover over it. This opens your **Applications Menu** - it's like a giant toy box 🧸 where all your programs live!
 
 You can:
 - Scroll through all the apps 📜
@@ -43,7 +43,7 @@ You can:
 
 **Try This!** 🧮
 
-1. Click "Show Applications" 🔍
+1. Click "Show Apps" 🔍
 2. Type "calc" and press Enter ⌨️
 3. The Calculator app will open! 🎉
 4. Try doing some math (what's 123 + 456?) 🤔
@@ -62,7 +62,7 @@ Your computer organizes everything into **files** and **folders**, just like a r
 
 Let's open the Files app to explore:
 
-1. Click "Show Applications"
+1. Click "Show Apps"
 2. Click on "Files" (or type "files")
 
 ![Files app displaying standard folders like Documents, Downloads, Music, Pictures, and Videos](../images/screenshots/chapter02-files-folders.png)
