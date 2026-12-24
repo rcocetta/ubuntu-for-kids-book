@@ -328,7 +328,7 @@ Permission denied
 - "Ubuntu 'Could not mount device' error"
 
 **Search multiple sources:**
-- Ubuntu Forums
+- Ubuntu Discourse
 - Ask Ubuntu (Stack Exchange site)
 - Reddit r/Ubuntu
 - Official Ubuntu documentation
@@ -366,7 +366,7 @@ Sometimes you need human help. That's okay! Here's when and how to ask:
 1. **Parents or guardians** - They probably know more than you think
 2. **Tech-savvy friends** - Know someone good with computers?
 3. **Teachers** - Especially if it's school-related
-4. **Online communities** - Ubuntu Forums, Ask Ubuntu
+4. **Online communities** - Ubuntu Discourse, Ask Ubuntu
 5. **Local Linux user groups** - Many cities have them!
 
 ### How to Ask for Help

@@ -55,17 +55,18 @@ Ubuntu has "flavors" - official variants with different desktops:
 
 - Desktop: LXQt
 - Very light and fast
-- Good for: Really old computers (less than 2 GB RAM)
+- Good for: Really old computers (2 GB RAM or more)
 
 ### Ubuntu MATE
 
 - Desktop: MATE
 - Traditional layout
 - Good for: People who liked old Ubuntu, classic feel
+- Note: There is no 26.04 version
 
 ### Ubuntu Studio
 
-- Desktop: Xfce + extras
+- Desktop: KDE Plasma + extras
 - Pre-loaded creative software
 - Good for: Music, video, graphics creators
 
@@ -203,7 +204,7 @@ Got an old, slow computer? These distros can revive it!
 ### Garuda Linux
 
 - **Based on:** Arch
-- **Gamingoptimized:** Lots of gaming tools pre-installed
+- **Gaming-optimized:** Lots of gaming tools pre-installed
 - **Beautiful:** Eye-candy desktop
 - **Performance tweaks:** Runs fast
 

@@ -1,7 +1,5 @@
 # Introduction: Your Computer Is a Superpower
 
-![Ubuntu Logo](images/illustrations/ubuntu-logo.svg)
-
 *Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.*
 
 Hey there! Do you have a laptop that just sits on your desk while you use your tablet or gaming console? Does your computer feel boring or confusing? This book is going to change that.
@@ -53,7 +51,7 @@ Each chapter will teach you something new. At the end of each chapter, you'll ha
 **What You Learned** - A quick summary of your new skills
 **Challenge** - Extra activities if you want to explore more
 
-This edition was written for **Ubuntu 24.04 LTS**. If your computer has a different version, some apps and menus may look a little different.
+This edition was written for **Ubuntu 26.04 LTS**. If your computer has a different version, some apps and menus may look a little different.
 
 You don't have to read this book in order. If you want to jump straight to "Installing Software" or "The Terminal," go for it! But if you're just starting out, reading from the beginning will help things make more sense.
 
