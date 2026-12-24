@@ -52,8 +52,8 @@ Track your progress capturing all 68 screenshots for "Ubuntu for Kids"
 - ✅ 🖐️ `chapter02-firefox.png` - Firefox opened to ubuntu.com
 - ✅ 🖐️ `chapter02-libreoffice-writer.png` - Writer with blank document
 - ✅ 🖐️ `chapter02-rhythmbox.png` - Rhythmbox music player
-- ✅ 🖐️ `chapter02-videos.png` - Videos app (Totem)
-- ✅ 🖐️ `chapter02-image-viewer.png` - Image Viewer app (eog)
+- ✅ 🖐️ `chapter02-videos.png` - Video Player app (Showtime)
+- ✅ 🖐️ `chapter02-image-viewer.png` - Image Viewer app (Loupe)
 - ✅ 🖐️ `chapter02-text-editor.png` - Text Editor with blank document
 - ✅ 🖐️ `chapter02-settings.png` - Settings app (About section)
 - ✅ 🖐️ `chapter02-window-controls.png` - Window with labeled controls (needs annotation)

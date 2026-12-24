@@ -116,7 +116,7 @@ We just used this! It helps you organize all your stuff 🗂️. Think of it as 
 - **Impress:** 🎤 For presentations (like PowerPoint - make slide shows!)
 - **Draw:** 🎨 For diagrams and flowcharts
 
-**📌 Note:** Some computers don't have LibreOffice, Rhythmbox or Videos yet. It depends on the choice made when Ubuntu was installed. Don't worry! You'll learn how to install them in [Chapter 5: Installing Software](05-installing-software.md).
+**📌 Note:** Some computers don't have LibreOffice, Rhythmbox or Video Player yet. It depends on the choice made when Ubuntu was installed. Don't worry! You'll learn how to install them in [Chapter 5: Installing Software](05-installing-software.md).
 
 We'll use these in Chapter 4 when we create things! 🚀
 
@@ -126,11 +126,11 @@ We'll use these in Chapter 4 when we create things! 🚀
 
 Play your music 🎶, organize songs into playlists 📝, and listen while you work! Perfect for jamming out to your favorite tunes! 🕺
 
-### Videos: Watch Movies 🎬🍿
+### Video Player: Watch Movies 🎬🍿
 
-![Videos app (Totem) video player interface](../images/screenshots/chapter02-videos.png)
+![Video Player app (Showtime) start screen](../images/screenshots/chapter02-videos.png)
 
-Also called Totem, this is your video player for watching movies 🎥 and videos! Movie night, anyone? 🌙
+Also called Showtime, this is your video player for watching movies 🎥 and videos! Movie night, anyone? 🌙
 
 ### Image Viewer: View Your Pictures 📷✨
 
