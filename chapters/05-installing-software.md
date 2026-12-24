@@ -82,7 +82,7 @@ Here are some programs kids LOVE! 💖 Try installing a few! (Software shopping 
 - Jump and run through snowy levels ❄️ (winter adventure!)
 - Free and fun! 🆓
 
-**Minetest** ⛏️ (like Minecraft)
+**Luanti** ⛏️ (like Minecraft - it used to be called Minetest)
 - Build and explore blocky worlds 🧱 (unlimited creativity!)
 - Completely free Minecraft alternative! 💎
 
@@ -219,7 +219,7 @@ With thousands of options, how do you decide? Ask yourself:
 **What do I want to DO?**
 - Make videos? Try OpenShot or Kdenlive
 - Learn coding? Install Scratch
-- Play games? Start with SuperTux or Minetest
+- Play games? Start with SuperTux or Luanti
 
 **Read the description!**
 - What does it do?
@@ -342,7 +342,7 @@ You're officially a software installer now! 🏆 Here's your new knowledge:
 
 **Hard:** 🔴 (Software Master level! 🧙‍♂️)
 1. Install Scratch 🐱 and make a simple program (code it!)
-2. Install Minetest ⛏️ and build something cool (creative mode!)
+2. Install Luanti ⛏️ and build something cool (creative mode!)
 3. Install a creative tool 🎨 and make a project with it (create!)
 4. Make a list 📝 of 10 programs you want to explore (wishlist!)
 5. Write a short review ✍️ of your favorite new program (share your opinion!)

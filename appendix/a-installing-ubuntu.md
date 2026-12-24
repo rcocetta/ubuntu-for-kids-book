@@ -9,7 +9,7 @@
 - A computer (laptop or desktop)
 - At least 4 GB of RAM (8 GB or more is better)
 - At least 25 GB of free disk space (more is better)
-- A USB drive (at least 4 GB)
+- A USB drive (at least 8 GB)
 - Internet connection
 - Patience! This takes 30-60 minutes
 
@@ -29,11 +29,15 @@ You have three options:
 
 ### Step 1: Download Ubuntu
 
-1. Go to `ubuntu.com/download/desktop`
-2. Click the download button for the latest LTS version
-3. Wait for the large file to download (about 3-5 GB)
+This book uses **Ubuntu 24.04 LTS**, so download that version. Then your screen will match the pictures!
 
-![Screenshot Placeholder: Ubuntu download page]
+1. Go to `releases.ubuntu.com/24.04`
+2. Click the file that ends in `desktop-amd64.iso`. If there is more than one, pick the highest number
+3. Wait for the large file to download (more than 6 GB)
+
+![Ubuntu 24.04 download page with a list of files](../images/screenshots/appendix-a-download-page.png)
+
+**Newer versions:** The main download page, `ubuntu.com/download/desktop`, offers a newer Ubuntu. It works well too, but some apps look different from this book.
 
 **LTS means Long Term Support** - it gets updates for 5 years!
 
@@ -73,7 +77,9 @@ You need to put Ubuntu on a USB drive so you can install it.
 4. Choose "Boot from USB" or your USB drive name
 5. Wait for Ubuntu to load
 
-![Screenshot Placeholder: Boot menu]
+![A simple boot menu listing the devices a computer can start from](../images/screenshots/appendix-a-boot-menu.png)
+
+*This boot menu comes from a virtual machine. Yours will look different and should list your USB drive.*
 
 ### Step 2: Try or Install?
 
@@ -103,17 +109,15 @@ You'll see two options:
 3. Choose your keyboard layout
 4. Click "Continue"
 
-![Screenshot Placeholder: Language selection]
-
 ### Step 4: Updates and Software
 
 Choose what to install:
 
-**Normal installation:**
+**Extended selection:**
 - Includes web browser, office suite, games, media players
-- Recommended for most people
+- Recommended for this book
 
-**Minimal installation:**
+**Default selection:**
 - Just basic stuff
 - You add what you want later
 - Smaller, faster
@@ -210,9 +214,9 @@ Settings > Additional Drivers
 
 If you have an NVIDIA graphics card or other special hardware, install the recommended drivers.
 
-### 3. Set Up Software Center
+### 3. Explore the App Center
 
-Open Ubuntu Software and browse around. Install programs you need!
+Open the App Center and browse around. Install programs you need!
 
 ### 4. Customize
 

@@ -128,7 +128,7 @@ Your Computer!
 Ubuntu takes GNU and Linux, adds:
 - Easy installer
 - Nice desktop (GNOME)
-- Software Center
+- App Center
 - Good defaults
 - Regular updates
 - User-friendly features
@@ -211,7 +211,7 @@ You're using open source all the time, even if you didn't know!
 ### Games
 
 - **SuperTux** - Platformer
-- **Minetest** - Minecraft clone
+- **Luanti** (used to be Minetest) - Minecraft clone
 - **0 A.D.** - Strategy game
 
 ### Invisible But Important

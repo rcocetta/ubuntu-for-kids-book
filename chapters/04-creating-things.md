@@ -210,7 +210,7 @@ Make a 30-second video about your day (mini-movie time! 🎬):
 4. Click Stop ⏹️ (that's a wrap!)
 5. Your recording is saved! 💾 (preserved forever!)
 
-![Screenshot Placeholder: Sound Recorder]
+![Sound Recorder app with the Record button at the top left](../images/screenshots/chapter04-sound-recorder.png)
 
 **Try This!** 🎯
 

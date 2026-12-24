@@ -4,7 +4,7 @@ Welcome to the REAL power of your computer! 🚀 The Terminal might look scary a
 
 ## What Is the Terminal? 🖥️
 
-![Screenshot Placeholder: Terminal window]
+![Terminal window open on the Ubuntu desktop](../images/screenshots/chapter07-terminal-window.png)
 
 The **Terminal** (also called the command line 📟 or shell 🐚) is a way to control your computer by typing commands ⌨️ instead of clicking things! 🖱️ It's like having a direct conversation with your computer! 💬
 
@@ -25,9 +25,9 @@ Think of it this way:
 
 1. Press `Ctrl + Alt + T` ⌨️ (keyboard shortcut - memorize this ONE! 🧠)
 2. Search for "Terminal" 🔍 in Applications 📱
-3. Right-click on desktop 🖱️ > "Open Terminal Here" (instant access!)
+3. Right-click on desktop 🖱️ > "Open in Terminal" (instant access!)
 
-![Screenshot Placeholder: Empty Terminal window]
+![Empty Terminal waiting for a command](../images/screenshots/chapter07-empty-terminal.png)
 
 You'll see something like:
 
@@ -66,7 +66,7 @@ Now try it:
 cowsay "Hello, I am learning Terminal!"
 ```
 
-![Screenshot Placeholder: cowsay output]
+![A cow made of text saying Hello, I am learning Terminal!](../images/screenshots/chapter07-cowsay.png)
 
 A cow 🐄 appears and says your message! 💬 This is HILARIOUS! 😂 Try different messages!
 
@@ -87,7 +87,7 @@ Then use it:
 figlet "AWESOME"
 ```
 
-![Screenshot Placeholder: figlet output]
+![The word AWESOME in big text letters](../images/screenshots/chapter07-figlet.png)
 
 Your text appears in HUGE letters made of characters! 🎨 It's like digital graffiti! 💥
 
@@ -104,7 +104,7 @@ Then:
 cmatrix
 ```
 
-![Screenshot Placeholder: cmatrix running]
+![Green Matrix-style characters falling down the Terminal](../images/screenshots/chapter07-cmatrix.png)
 
 Watch the Matrix-style falling characters! ⚡🟢 SO COOL! Press `Ctrl + C` to stop.
 
@@ -271,7 +271,7 @@ Clears the Terminal window. Or press `Ctrl + L`
 
 ## Installing Software the Fast Way
 
-Remember Chapter 5? We installed software through the Software Center. With Terminal, it's faster!
+Remember Chapter 5? We installed software through the App Center. With Terminal, it's faster!
 
 ### apt - Package Manager
 
@@ -544,7 +544,7 @@ You're now a Terminal wizard! 🧙‍♂️⚡ Here's your magical knowledge:
 
 For one task (organizing files, creating a project structure, installing software):
 1. Do it ONLY using Terminal commands 💻 (no clicking! Pure typing! ⌨️)
-2. No clicking in Files 📁❌ or Software Center 🏪❌ (Terminal or nothing!)
+2. No clicking in Files 📁❌ or App Center 🏪❌ (Terminal or nothing!)
 3. Time yourself ⏱️ (speed run!)
 4. Write down the exact commands you used 📝 (documentation!)
 5. Try to do the same task faster next time! ⚡ (optimize!)

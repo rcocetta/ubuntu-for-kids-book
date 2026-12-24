@@ -22,9 +22,9 @@ The following SVG diagrams were created specifically for this book and are licen
 - **Note:** Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.
 - **Usage:** Educational, non-commercial use in accordance with CC BY-SA 3.0
 
-## Screenshots (To Be Added)
+## Screenshots
 
-All Ubuntu, GNOME, and open-source application screenshots will be taken from actual Ubuntu systems or sourced from Wikimedia Commons with proper attribution.
+All Ubuntu, GNOME, and open-source application screenshots are taken from actual Ubuntu systems or sourced from Wikimedia Commons with proper attribution.
 
 **Open source software screenshots include:**
 - Ubuntu Desktop (GPL)
@@ -33,22 +33,26 @@ All Ubuntu, GNOME, and open-source application screenshots will be taken from ac
 - GIMP (GPL)
 - Files/Nautilus (GPL)
 - GNOME Terminal (GPL)
-- Ubuntu Software Center (GPL)
+- Ubuntu App Center (GPL)
 
 Screenshots of GPL-licensed software are permitted under fair use for educational purposes and to illustrate the software's functionality.
 
-## Hardware Photos (Planned)
+## Photos
 
-When hardware photos are added, they will be sourced from:
-- Wikimedia Commons (CC BY, CC BY-SA, or CC0)
-- Pixabay (CC0)
-- Pexels (CC0)
+These photos keep their own licenses. The book's NonCommercial license does not apply to them.
 
-Each will be individually attributed here with:
-- Filename
-- Source URL
-- License
-- Author (if required)
+- `screenshots/chapter01-cpu-diagram.png`: [2023 Intel Core i7 12700KF (4)](https://commons.wikimedia.org/wiki/File:2023_Intel_Core_i7_12700KF_(4).jpg) by Jacek Halicki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `screenshots/chapter01-keyboard-mouse.png`: [Wireless computer keyboard with mouse an USB receiver](https://commons.wikimedia.org/wiki/File:Wireless_computer_keyboard_with_mouse_an_USB_receiver.jpg) by Andreas Schwarzkopf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Galaxy photo shown in `chapter02-image-viewer.png` and `chapter04-openshot-timeline.png`: [Stars Galaxy Rocky Mountain (Unsplash)](https://commons.wikimedia.org/wiki/File:Stars_Galaxy_Rocky_Mountain_(Unsplash).jpg) by Jeremy Thomas, CC0
+
+Screenshots of other Linux distributions in Appendix C, resized from Wikimedia Commons:
+
+- `screenshots/appendix-c-linux-mint.jpg`: [LinuxMint22-Wilma-English](https://commons.wikimedia.org/wiki/File:LinuxMint22-Wilma-English.png), uploaded by Mipinggrey, GPL
+- `screenshots/appendix-c-elementary-os.jpg`: [Elementary OS 8.0 menu 1](https://commons.wikimedia.org/wiki/File:Elementary_OS_8.0_menu_1_-_English.png) by elementary, Inc., GPLv3
+- `screenshots/appendix-c-pop-os.jpg`: [COSMIC Epoch 1.0.0 alpha with apps](https://commons.wikimedia.org/wiki/File:COSMIC_Epoch_1.0.0_alpha_with_apps.png) by System76, GPLv3
+- `screenshots/appendix-c-zorin-os.jpg`: [ZorinOS-18-Core](https://commons.wikimedia.org/wiki/File:ZorinOS-18-Core.png) by ZoraFlottant, CC0
+
+**Free to use (confirmed by the author):** `chapter01-ram-stick.png`, `chapter01-storage-drives.png`, `chapter01-monitor-speakers.png`
 
 ## Adding New Images
 
@@ -88,4 +92,4 @@ If unsure about an image's license or compatibility, refer to:
 ---
 
 *This attributions file is maintained as part of the Ubuntu for Kids book project.*
-*Last updated: February 12, 2026*
+*Last updated: December 23, 2026*

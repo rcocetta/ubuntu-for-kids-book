@@ -116,7 +116,7 @@ We just used this! It helps you organize all your stuff 🗂️. Think of it as 
 - **Impress:** 🎤 For presentations (like PowerPoint - make slide shows!)
 - **Draw:** 🎨 For diagrams and flowcharts
 
-**📌 Note:** If LibreOffice isn't installed on your computer, don't worry! You'll learn how to install it in [Chapter 5: Installing Software](05-installing-software.md).
+**📌 Note:** Some computers don't have LibreOffice, Rhythmbox or Videos yet. It depends on the choice made when Ubuntu was installed. Don't worry! You'll learn how to install them in [Chapter 5: Installing Software](05-installing-software.md).
 
 We'll use these in Chapter 4 when we create things! 🚀
 
@@ -189,14 +189,14 @@ Let's look at a file's properties (detective work time!):
 
 When you open a program, it appears in a **window**. Let's learn to control windows like a pro! 😎
 
-![Window showing title bar and control buttons (will be annotated with labels)](../images/screenshots/chapter02-window-controls.png)
+![Files window with labels for the title bar and the Minimize, Maximize and Close buttons](../images/screenshots/chapter02-window-controls.png)
 
 **Title Bar (Top):** 📌
 - Shows the program name 🏷️
 - Grab here to drag the window around 👋 (like moving furniture!)
 
 **Three Buttons (Top Right):** 🔘🔘🔘
-- **Minimize (-):** 📦 Hide window temporarily (it goes to the top bar - like putting a toy away!)
+- **Minimize (-):** 📦 Hide window temporarily (it goes to the Dock - like putting a toy away!)
 - **Maximize (□):** 🔲 Make window fill the whole screen (MAXIMIZE POWER! ⚡)
 - **Close (X):** ❌ Quit the program (bye bye! 👋)
 
@@ -208,8 +208,8 @@ Let's practice with windows (window ninja training! 🥷):
 2. Drag the window around by its title bar 👆 (wheee! 🎢)
 3. Click Maximize 🔲 - it fills the screen!
 4. Click Maximize again - it shrinks back 📦
-5. Click Minimize 📉 - it disappears (look for it in the top bar!)
-6. Click it in the top bar - it comes back! 🎉
+5. Click Minimize 📉 - it disappears (look for it in the Dock!)
+6. Click it in the Dock - it comes back! 🎉
 7. Click the X ❌ to close it
 
 **Pro Tip:** 💡 You can also right-click on the title bar for more options! Secret menu unlocked! 🔓

@@ -81,7 +81,7 @@ Ubuntu has "flavors" - official variants with different desktops:
 
 ### Linux Mint
 
-![Placeholder: Linux Mint screenshot]
+![Linux Mint desktop with two open windows and a taskbar at the bottom](../images/screenshots/appendix-c-linux-mint.jpg)
 
 - **Based on:** Ubuntu
 - **Looks like:** Windows
@@ -97,7 +97,7 @@ Ubuntu has "flavors" - official variants with different desktops:
 
 ### elementary OS
 
-![Placeholder: elementary OS screenshot]
+![elementary OS desktop with the Applications menu open and a dock at the bottom](../images/screenshots/appendix-c-elementary-os.jpg)
 
 - **Based on:** Ubuntu
 - **Looks like:** macOS
@@ -113,7 +113,7 @@ Ubuntu has "flavors" - official variants with different desktops:
 
 ### Pop!_OS
 
-![Placeholder: Pop!_OS screenshot]
+![Pop!_OS desktop with four windows tiled side by side](../images/screenshots/appendix-c-pop-os.jpg)
 
 - **Based on:** Ubuntu
 - **Made by:** System76 (computer company)
@@ -129,7 +129,7 @@ Ubuntu has "flavors" - official variants with different desktops:
 
 ### Zorin OS
 
-![Placeholder: Zorin OS screenshot]
+![Zorin OS desktop with a mountain wallpaper and a taskbar at the bottom](../images/screenshots/appendix-c-zorin-os.jpg)
 
 - **Based on:** Ubuntu
 - **Looks like:** Windows or macOS (you choose!)

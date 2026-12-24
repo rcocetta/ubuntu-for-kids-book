@@ -21,6 +21,8 @@ This book transforms the Ubuntu laptop from an ignored device into a superpower 
 
 ## Book Structure
 
+This edition covers **Ubuntu 24.04 LTS**.
+
 - **[Introduction](00-introduction.md):** Why this book exists and what you'll learn
 - **[Chapter 1: What Is a Computer?](chapters/01-what-is-a-computer.md)**
 - **[Chapter 2: Meet Ubuntu](chapters/02-meet-ubuntu.md)**
@@ -32,6 +34,7 @@ This book transforms the Ubuntu laptop from an ignored device into a superpower 
 - **[Chapter 8: When Things Go Wrong](chapters/08-when-things-go-wrong.md)**
 - **[Appendix A: Installing Ubuntu](appendix/a-installing-ubuntu.md)**
 - **[Appendix B: What Is Open Source?](appendix/b-open-source.md)**
+- **[Appendix C: Other Linux Distributions](appendix/c-other-distros.md)**
 - **[Glossary](appendix/glossary.md)**
 
 ## License
