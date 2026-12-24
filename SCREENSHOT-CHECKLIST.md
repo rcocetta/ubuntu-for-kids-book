@@ -143,7 +143,7 @@ Track your progress capturing all 68 screenshots for "Ubuntu for Kids"
 
 - ✅ 🖐️ `chapter08-no-wifi.png` - Network icon showing disconnected (disconnect first)
 - ✅ 🖐️ `chapter08-error-dialog.png` - Typical error message dialog
-- ✅ 🖐️ `chapter08-system-monitor.png` - System Monitor Resources tab
+- ✅ 🖐️ `chapter08-system-monitor.png` - Resources app, Processor page
 - ✅ 🖐️ `chapter06-sound-settings.png` - Settings > Sound (reused from Chapter 6)
 - ✅ 🖐️ `chapter08-open-with.png` - Open With dialog (right-click any file)
 

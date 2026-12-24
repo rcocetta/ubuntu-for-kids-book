@@ -92,7 +92,7 @@ Sometimes this is all it takes!
 - Open the program again
 
 **Step 2: Force quit if it's frozen**
-1. Open System Monitor (search for it in Applications) and click "Processes"
+1. Open Resources (search for it in Applications) and click "Processes"
 2. Find the frozen program
 3. Click "End Process"
 4. Try opening it again
@@ -115,12 +115,12 @@ This fixes more problems than you'd think!
 **Step 6: Check system resources**
 Maybe your computer is running out of memory:
 
-1. Open System Monitor (search for it)
-2. Look at CPU and RAM usage
+1. Open Resources (search for it)
+2. Look at "Processor" (CPU) and "Memory" (RAM) usage
 3. If they're at 100%, close some programs
 4. Try your program again
 
-![System Monitor showing CPU, memory and network use](../images/screenshots/chapter08-system-monitor.png)
+![Resources app showing processor, memory and network use](../images/screenshots/chapter08-system-monitor.png)
 
 ### Problem 3: The Computer Is Really Slow
 
@@ -140,8 +140,8 @@ Maybe your computer is running out of memory:
 Fresh start = faster computer!
 
 **Step 3: Check what's using resources**
-1. Open System Monitor
-2. Click the "Processes" tab
+1. Open Resources
+2. Click "Processes"
 3. Look for programs using lots of CPU or memory
 4. Select them and click "End Process" if you don't need them
 
@@ -154,6 +154,7 @@ Fresh start = faster computer!
 **Step 5: Check for malware** (rare on Ubuntu, but possible)
 ```bash
 sudo apt install clamav
+sudo systemctl stop clamav-freshclam
 sudo freshclam
 clamscan -r /home/yourusername
 ```
@@ -226,7 +227,7 @@ Use arrow keys to navigate, M to unmute. Press Esc to exit.
 - Right-click the file
 - Choose "Open With..."
 - Select the program you want
-- Check "Set as default" to always use that program
+- Turn on "Always use for this file type" to always use that program
 
 ![Window for choosing which app opens a file](../images/screenshots/chapter08-open-with.png)
 
@@ -320,7 +321,7 @@ Permission denied
 - Bad: "Firefox won't open" (might get Windows solutions)
 
 **Include version if relevant:**
-- "Ubuntu 24.04 sound not working"
+- "Ubuntu 26.04 sound not working"
 
 **Use the exact error message:**
 - Copy and paste the error in quotes
@@ -389,7 +390,7 @@ Sometimes you need human help. That's okay! Here's when and how to ask:
 
 **Example good help request:**
 
-"I'm trying to install SuperTux on Ubuntu 24.04 using the App Center, but I get an error that says 'Package has unmet dependencies.' I already ran 'sudo apt update' and restarted my computer. What should I try next?"
+"I'm trying to install SuperTux on Ubuntu 26.04 using the App Center, but I get an error that says 'Package has unmet dependencies.' I already ran 'sudo apt update' and restarted my computer. What should I try next?"
 
 **Example bad help request:**
 
@@ -525,7 +526,7 @@ You're now a troubleshooting hero! 🦸🔧 Here's your problem-solving toolkit:
 ## Challenge Activities 🏆
 
 **Easy:** 🟢 (Problem Solver Rookie level! 🌱)
-1. Practice force-quitting a program 🔨 using System Monitor (controlled chaos!)
+1. Practice force-quitting a program 🔨 using Resources (controlled chaos!)
 2. Check your disk space 💾 and free up room if needed (spring cleaning!)
 3. Update your system 🔄 and install any pending updates (stay current!)
 

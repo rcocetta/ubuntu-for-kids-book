@@ -79,7 +79,7 @@ Just take these screenshots. Press PrtSc (Print Screen) after each one. Files go
 ## Chapter 8 - Troubleshooting (5 screenshots)
 1. Disconnect WiFi → screenshot top bar
 2. Try opening fake file → error dialog
-3. System Monitor → Resources tab
+3. Resources → Processor page
 4. Settings → Sound
 5. Right-click file → Open With dialog
 
