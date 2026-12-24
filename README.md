@@ -21,6 +21,8 @@ This book transforms the Ubuntu laptop from an ignored device into a superpower 
 
 This edition covers **Ubuntu 26.04 LTS**.
 
+**Read it online:** <https://rcocetta.github.io/ubuntu-for-kids-book/>. To build the website yourself, run `pip install -r site/requirements.txt` and then `python3 site/build.py`, which writes it to `_site/`.
+
 - **[Introduction](00-introduction.md):** Why this book exists and what you'll learn
 - **[Chapter 1: What Is a Computer?](chapters/01-what-is-a-computer.md)**
 - **[Chapter 2: Meet Ubuntu](chapters/02-meet-ubuntu.md)**
