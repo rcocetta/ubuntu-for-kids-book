@@ -24,7 +24,7 @@ Creators have WAY more fun than consumers! 🎉 Plus, when you make something am
 
 Let's write something amazing! (Author mode activated! ✨):
 
-1. Click "Show Applications" 📱
+1. Click "Show Apps" 📱
 2. Type "writer" ⌨️ and open LibreOffice Writer
 3. Start typing! 🎯 (Your cursor is blinking - it's waiting for your brilliance!)
 
@@ -93,20 +93,20 @@ Make it look AMAZING with a title, colors 🌈, and good formatting! Show off yo
 
 ## Drawing and Art: GIMP and Drawing Apps 🎨🖌️
 
-Ubuntu has several apps for creating art! 🖼️ Time to become a digital artist! 👨‍🎨
+Ubuntu has several apps for creating art! 🖼️ Time to become a digital artist! 👨‍🎨 **You might need to install them first** 📥 (we'll learn how in Chapter 5).
 
 ### Drawing App (for Quick Sketches) ✏️
 
 ![Drawing app open with a blank canvas and drawing tools](../images/screenshots/chapter04-drawing-app.png)
 
-1. Open "Show Applications" 📱
+1. Open "Show Apps" 📱
 2. Search for "Drawing" 🔍
 3. Use the tools to draw! 🎨 (Your canvas awaits!)
 
 Tools you'll find (your art arsenal! 🛠️):
 - **Pencil:** ✏️ Freehand drawing (doodle time!)
 - **Shapes:** ⭕🔲🔺 Circles, rectangles, triangles (geometry art!)
-- **Fill Bucket:** 🪣 Fill an area with color (splash! 💦)
+- **Fill Bucket:** 🪣 Fill an area with color (splash! 💦) Turn it on first: ☰ > Preferences > Tools > tick "Paint"
 - **Text:** 📝 Add words (label your masterpiece!)
 - **Eraser:** 🧹 Fix mistakes (nobody's perfect!)
 
