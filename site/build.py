@@ -155,13 +155,16 @@ html:not(.js) .sw,html:not(.js) .side input,html:not(.js) .bat{display:none}
 
 PRINT = """@media print{
 :root{color-scheme:light}
-html,body,.win,.in,main,.sec,.sec *,.hero,.hero *,.try,.try *,.tip,.next,.challenge,.ft,.ft *,.part,.part *,.app,.app *{background:#fff!important;color:#000!important;box-shadow:none!important;text-shadow:none!important;clip-path:none!important}
-body,.win,main,main.home{display:block!important;margin:0!important;padding:0!important;max-width:none!important;font-size:11pt}
+html,body,.win,.in,main,.sec,.sec *,.hero,.hero *,.intro,.intro *,.try,.try *,.tip,.next,.challenge,.ft,.ft *,.part,.part *,.app,.app *{background:#fff!important;color:#000!important;box-shadow:none!important;text-shadow:none!important;clip-path:none!important}
+body,.win,main,main.home{display:block!important;margin:0!important;padding:0!important;max-width:none!important;min-height:0!important;font-size:11pt}
 body:before,.hero:before,.bar,.dock,.side,.tb,.art,.pn,.ico{display:none!important}
 .hero,.in,.hw,.home .intro,.part{display:block!important;margin:0!important;padding:0!important;width:auto!important;max-width:none!important}
 .sec>*,.try>*{width:auto!important;max-width:none!important}
 .sec{margin-top:1.5em!important}.sec h2,.hero h1,.home h1{font-size:18pt!important;margin:.6em 0!important}
 .try{border:1px solid #000!important;padding:.5em 1em!important;margin:1em 0!important;border-radius:0!important}
+li:before{color:#000!important}
+.parts,.two,.app,.app .ds{display:block!important;margin:0!important}.app{padding:.3em 0!important;text-align:left!important;break-inside:avoid}
+.app .e,.app strong{display:inline!important;float:none!important;margin:0 .4em 0 0!important;font-size:12pt!important}.app .cn{display:none!important}
 pre,:not(pre)>code{border:1px solid #999;white-space:pre-wrap;font-size:10pt}
 h2,h3{break-after:avoid}figure,pre,li{break-inside:avoid}figure img{max-height:11cm;width:auto}
 }

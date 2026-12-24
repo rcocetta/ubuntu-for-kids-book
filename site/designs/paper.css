@@ -36,7 +36,7 @@ body{background:var(--bg);overflow-x:hidden}
 .home .pit{font-size:1.4rem;font-weight:600;max-width:26em;margin-bottom:5vw}
 .home .art{grid-column:2;grid-row:1/3;align-self:end;max-height:520px;margin-bottom:-22px}
 .part{color:#fff;padding:54px var(--side) 62px}.part h2{font-size:1.5rem;font-weight:600;margin-bottom:.8em}
-.p0{background:var(--aub)}.p1{background:var(--mid)}.p2{background:#451038}.p3{background:var(--dark)}.p4{background:#5E2750}
+.p0{background:var(--aub)}.p1{background:var(--mid)}.p2{background:#451038}.p3{background:var(--dark)}.p4{background:#5E2750}.p5{background:var(--aub)}
 .part+.part{margin-top:-28px;clip-path:polygon(0 28px,100% 0,100% 100%,0 100%);padding-top:82px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:34px 44px}
 .app{color:#fff;display:block}
