@@ -148,7 +148,7 @@ The **Dock** (the bar on the left with your favorite apps) can be customized!
 
 1. Open the app you want to add
 2. Right-click its icon in the Dock
-3. Choose "Pin to Dash"
+3. Choose "Pin to Dock"
 
 Now it stays in the Dock even when closed!
 
@@ -258,17 +258,17 @@ Control how your computer saves energy:
 
 How long before the screen turns off?
 
-1. Settings > Power
-2. Find "Screen Blank"
-3. Choose a time (5 minutes is good)
+1. Settings > Power > "Power Saving"
+2. Turn on "Automatic Screen Blank"
+3. Choose a time in "Delay" (5 minutes is good)
 
 ### Automatic Suspend
 
 Should your computer go to sleep automatically?
 
-1. Settings > Power
+1. Settings > Power > "Power Saving"
 2. Find "Automatic Suspend"
-3. Choose when (15-30 minutes is typical)
+3. Turn it on and choose when in "Delay" (15-30 minutes is typical)
 
 **Why this matters:**
 - Saves battery
@@ -317,7 +317,7 @@ Want to make your own shortcuts? You can!
 2. Scroll down to see all shortcuts
 3. Click "View and Customize Shortcuts"
 4. Click on any command to change its shortcut
-5. Or click "+" to add a new custom shortcut
+5. Or click "Custom Shortcuts" > "Add Shortcut…" to add a new custom shortcut
 
 ![Keyboard Shortcuts window with a list of categories](../images/screenshots/chapter06-keyboard-shortcuts.png)
 
