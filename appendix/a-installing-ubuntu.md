@@ -7,7 +7,7 @@
 ### What You Need
 
 - A computer (laptop or desktop)
-- At least 4 GB of RAM (8 GB or more is better)
+- At least 6 GB of RAM (8 GB or more is better)
 - At least 25 GB of free disk space (more is better)
 - A USB drive (at least 8 GB)
 - Internet connection
@@ -29,15 +29,15 @@ You have three options:
 
 ### Step 1: Download Ubuntu
 
-This book uses **Ubuntu 24.04 LTS**, so download that version. Then your screen will match the pictures!
+This book uses **Ubuntu 26.04 LTS**, so download that version. Then your screen will match the pictures!
 
-1. Go to `releases.ubuntu.com/24.04`
-2. Click the file that ends in `desktop-amd64.iso`. If there is more than one, pick the highest number
-3. Wait for the large file to download (more than 6 GB)
+1. Go to `ubuntu.com/download/desktop`
+2. Find **Ubuntu 26.04 LTS** (there may be another number at the end, like 26.04.1). Click "Download" next to "Intel or AMD 64-bit architecture"
+3. Wait for the large file to download (about 6 GB)
 
-![Ubuntu 24.04 download page with a list of files](../images/screenshots/appendix-a-download-page.png)
+![Ubuntu download page with a green Download button for Ubuntu 26.04.1 LTS](../images/screenshots/appendix-a-download-page.png)
 
-**Newer versions:** The main download page, `ubuntu.com/download/desktop`, offers a newer Ubuntu. It works well too, but some apps look different from this book.
+**Newer versions:** The same page also offers a newer Ubuntu. It works well too, but some apps look different from this book.
 
 **LTS means Long Term Support** - it gets updates for 5 years!
 
@@ -81,7 +81,17 @@ You need to put Ubuntu on a USB drive so you can install it.
 
 *This boot menu comes from a virtual machine. Yours will look different and should list your USB drive.*
 
-### Step 2: Try or Install?
+### Step 2: Start the Installer
+
+The installer opens by itself. Click "Next" after each page:
+
+1. Choose your language
+2. Turn on accessibility options if you need them (like large text)
+3. Choose your keyboard layout
+4. Connect to the internet
+5. If it says an update is available for the installer, click "Update now" or "Skip"
+
+### Step 3: Try or Install?
 
 You'll see two options:
 
@@ -102,19 +112,14 @@ You'll see two options:
 - Keyboard and mouse work
 - Everything seems to function
 
-### Step 3: Start the Installer
-
-1. Click "Install Ubuntu" on the desktop
-2. Choose your language
-3. Choose your keyboard layout
-4. Click "Continue"
+**After trying:** Click the install icon at the top of the Dock to open the installer again.
 
 ### Step 4: Updates and Software
 
-Choose what to install:
+If you are asked how to install Ubuntu, keep "Interactive installation". Then choose what to install:
 
 **Extended selection:**
-- Includes web browser, office suite, games, media players
+- Includes web browser, office suite, media players
 - Recommended for this book
 
 **Default selection:**
@@ -122,9 +127,9 @@ Choose what to install:
 - You add what you want later
 - Smaller, faster
 
-**Download updates while installing:** Check this if you have good internet
-
 **Install third-party software:** Check this for better hardware support
+
+**Support for additional media formats:** Check this to play more kinds of music and videos
 
 ### Step 5: Installation Type
 
@@ -141,22 +146,15 @@ Choose what to install:
 - Choose which OS at startup
 - Both operating systems share the hard drive
 
-**Something else:**
+**Manual installation:**
 - Advanced option for manual partitioning
 - Only for experienced users
 
 **Ask an adult which option to choose!**
 
-### Step 6: Choose Your Location
+If you are asked about encryption next, "No encryption" is the simplest choice.
 
-Click your location on the map or type your city.
-
-This sets:
-- Time zone
-- Regional formats
-- Download servers
-
-### Step 7: Create Your Account
+### Step 6: Create Your Account
 
 Fill in:
 - Your name
@@ -168,17 +166,22 @@ Fill in:
 **Important:** Remember your password! Write it down somewhere safe.
 
 Choose:
-- **Log in automatically:** Computer starts without asking for password
-- **Require password to log in:** More secure (recommended)
+- **Require my password to log in** checked: More secure (recommended)
+- **Not checked:** Computer starts without asking for password
+
+### Step 7: Choose Your Location
+
+Click your location on the map or type your city.
+
+This sets your time zone.
 
 ### Step 8: Wait for Installation
 
-Now Ubuntu installs! This takes 15-30 minutes.
+Check your choices, then click "Install". Now Ubuntu installs! This takes 15-30 minutes.
 
 You'll see:
 - Progress bar
 - Slideshow explaining Ubuntu features
-- Estimated time remaining
 
 **Don't:**
 - Unplug the computer
@@ -190,7 +193,7 @@ Go grab a snack!
 ### Step 9: Restart
 
 When installation finishes:
-1. Click "Restart Now"
+1. Click "Restart now"
 2. Remove the USB drive when prompted
 3. Press Enter
 4. Wait for Ubuntu to start
@@ -210,9 +213,11 @@ This gets all the latest updates and security patches.
 
 ### 2. Install Drivers
 
-Settings > Additional Drivers
+If you have an NVIDIA graphics card, install the recommended drivers:
 
-If you have an NVIDIA graphics card or other special hardware, install the recommended drivers.
+```bash
+sudo ubuntu-drivers install --recommended
+```
 
 ### 3. Explore the App Center
 
@@ -244,15 +249,28 @@ Use arrow keys to select, press Enter to boot.
 
 Want Windows or Ubuntu to be the default?
 
-1. Install Grub Customizer:
+**Ask an adult to help with this one!**
+
+1. In the startup menu, write down the full name of your preferred OS, like `Windows Boot Manager (on /dev/sda1)`
+2. Start Ubuntu and open the settings file:
 ```bash
-sudo apt install grub-customizer
+sudo nano /etc/default/grub
 ```
 
-2. Open Grub Customizer
-3. Move your preferred OS to the top
-4. Save
-5. Next boot, that OS will be the default
+3. Find the line `GRUB_DEFAULT=0`. Replace the `0` with the name you wrote down, inside quotes:
+```
+GRUB_DEFAULT="Windows Boot Manager (on /dev/sda1)"
+```
+
+4. Save with Ctrl + O and Enter, then exit with Ctrl + X
+5. Update the startup menu:
+```bash
+sudo update-grub
+```
+
+6. Next boot, that OS will be the default
+
+To make Ubuntu the default again, change the line back to `GRUB_DEFAULT=0` and repeat step 5.
 
 ## Troubleshooting Installation
 
@@ -269,7 +287,7 @@ sudo apt install grub-customizer
 **Solution:**
 - Connect with ethernet cable temporarily
 - Install updates - they often include wireless drivers
-- Settings > Additional Drivers > Install wireless driver
+- Run `sudo ubuntu-drivers install` in the Terminal to look for a wireless driver
 
 ### Problem: Screen resolution is wrong
 
@@ -345,7 +363,7 @@ Disadvantages:
 - ubuntu.com/tutorials
 
 **Community Help:**
-- Ubuntu Forums: ubuntuforums.org
+- Ubuntu Discourse: discourse.ubuntu.com
 - Ask Ubuntu: askubuntu.com
 - Reddit: r/Ubuntu
 
