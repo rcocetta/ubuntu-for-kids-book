@@ -26,7 +26,7 @@ Pretty cool, right? 😎
 
 Let's open it and start exploring:
 
-1. Click "Show Applications" 📱
+1. Click "Show Apps" 📱
 2. Click the Firefox icon 🦊 (or type "firefox") ⌨️
 
 ### Parts of Firefox 🧩
@@ -39,7 +39,6 @@ Think of Firefox like the dashboard of a spaceship 🚀 - each button has a spec
 **Tabs:** 📑 Open multiple websites at once (like having many books open!)
 **Back/Forward Buttons:** ⬅️➡️ Time travel through pages you've visited!
 **Refresh Button:** 🔄 Reload the current page (get the latest info!)
-**Home Button:** 🏠 Zoom back to your starting page!
 **Bookmarks:** ⭐ Save your favorite websites (like keeping a treasure map!)
 **Menu (Three Lines):** ☰ More options and settings (the secret panel!)
 
@@ -151,7 +150,7 @@ When you find a website you LOVE, **bookmark** it so you can find it again easil
 
 **To bookmark a page:** 🔖
 1. While on the page you like 💖, click the menu (three lines) ☰
-2. Choose "Bookmark Page" ⭐
+2. Choose "Bookmarks", then "Bookmark current tab…" ⭐
 3. Or press `Ctrl + D` ⌨️ (D = Don't forget this page!)
 
 **To see your bookmarks:** 📚

@@ -58,7 +58,7 @@ First, we need to install it:
 sudo apt install cowsay
 ```
 
-Type your password when asked (you won't see it as you type - that's NORMAL! It's invisible for security! 🔒)
+Type your password when asked (you'll only see stars `*` as you type - that's NORMAL! It's hidden for security! 🔒)
 
 Now try it:
 

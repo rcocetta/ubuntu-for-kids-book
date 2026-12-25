@@ -24,22 +24,22 @@ The **App Center** is Ubuntu's built-in app store — like Google Play or the Ap
 ### Opening the App Center 🔓
 
 1. Click the Ubuntu logo to open Applications 📱
-2. Search for "App Center" 🔍 or look for the blue bag icon 🛍️
+2. Search for "App Center" 🔍 or look for the orange bag icon 🛍️
 3. The App Center opens! 🎉 (Welcome to software paradise!)
 
 ![Ubuntu App Center open showing featured apps and categories](../images/screenshots/chapter05-software-interface.png)
 
 ### Finding Cool Software 🔍🎯
 
-The App Center has categories (organized like a library! 📚):
+The App Center has categories (organized like a library! 📚). A few are on the left side, and after a search you can pick from all of them, like these:
 
-- **Audio & Video:** 🎵🎬 Music and video players, editors, recorders (multimedia magic!)
-- **Developer Tools:** 💻 For coding and programming (future developer!)
+- **Music and Audio** / **Photo and Video:** 🎵🎬 Music and video players, editors, recorders (multimedia magic!)
+- **Development:** 💻 For coding and programming (future developer!)
 - **Education:** 🎓 Learning apps and games (make learning fun!)
 - **Games:** 🎮 All kinds of games! (playtime!)
-- **Graphics & Photography:** 🎨📸 Drawing, painting, photo editing (artist tools!)
+- **Art and Design:** 🎨📸 Drawing, painting, photo editing (artist tools!)
 - **Productivity:** 📊 Office tools, organizers, note-taking (get stuff done!)
-- **Science & Engineering:** 🔬🔧 Math, science, and engineering tools (brainy stuff!)
+- **Science:** 🔬🔧 Math, science, and engineering tools (brainy stuff!)
 
 **Try This!** 🎯
 
@@ -65,7 +65,7 @@ Let's install your first program! 🎉 We'll start with **SuperTux**, a fun Mari
 7. You'll need to enter the computer password 🔐 (ask your parent if you don't know it!)
 8. Wait for it to download and install ⏳ (patience! Good things take time! ⏰)
 
-![App Center showing installation progress bar for SuperTux](../images/screenshots/chapter05-installing.png)
+![App Center showing installation progress for SuperTux](../images/screenshots/chapter05-installing.png)
 
 9. When it's done ✅, click "Open" 🚀 to play! (GAME ON!)
 10. Or find it later 📱 in your Applications menu (it'll be waiting for you!)
@@ -105,7 +105,7 @@ Here are some programs kids LOVE! 💖 Try installing a few! (Software shopping 
 
 ### Creative Software 🎨✨ (Unleash your inner artist! 🖌️)
 
-**Scratch** 🐱 (visual programming)
+**Scratch** 🐱 (visual programming) - search for **TurboWarp**, which works like Scratch
 - Learn to code by making games 🎮 (code + games = FUN!)
 - Drag and drop blocks to program 🧩 (no typing required!)
 - Perfect for beginners! 🌟 (start your coding journey!)
@@ -144,7 +144,7 @@ Here are some programs kids LOVE! 💖 Try installing a few! (Software shopping 
 - See constellations and planets 🪐 (astronomy adventure!)
 - Learn astronomy! 🌌 (become a star expert!)
 
-**Anki** 🃏 (flashcard app)
+**Anki** 🃏 (flashcard app) - not in the App Center, so ask a parent to get it from apps.ankiweb.net
 - Make flashcards to study 📝 (ace those tests!)
 - Great for learning ANYTHING! 🧠 (memory master!)
 - Uses spaced repetition 🔄 (scientifically proven!)
@@ -218,7 +218,7 @@ With thousands of options, how do you decide? Ask yourself:
 
 **What do I want to DO?**
 - Make videos? Try OpenShot or Kdenlive
-- Learn coding? Install Scratch
+- Learn coding? Install TurboWarp (it works like Scratch)
 - Play games? Start with SuperTux or Luanti
 
 **Read the description!**
@@ -244,7 +244,7 @@ Installed something you don't like? No problem! 🙅 It's YOUR computer - you ca
 1. Open the App Center 🏪
 2. Search for the program by name 🔍 (find it again!)
 3. Click on it — instead of "Install" you'll see "Uninstall" ❌
-4. Click "Uninstall" and confirm ✅ (bye bye!)
+4. Click "Uninstall" ✅ and enter the password if asked (bye bye!)
 
 ![App Center showing the Uninstall button for an installed app](../images/screenshots/chapter05-remove-button.png)
 
@@ -293,12 +293,12 @@ Think about what you want to do with your computer, then:
 
 **Keep it organized:**
 - You can organize Applications into folders
-- Right-click in the Applications menu to make new groups
+- Drag one app onto another in the Applications menu to make new groups
 
 **Update regularly:**
 - The App Center will tell you when updates are available
 - Updates fix bugs and add features
-- Click "Update All" when you see the notification
+- Click "Manage", then "Update all" to get them
 
 **Don't install too much:**
 - More software = less space on your hard drive
@@ -341,7 +341,7 @@ You're officially a software installer now! 🏆 Here's your new knowledge:
 4. Organize your Applications menu 📱 (clean and organized!)
 
 **Hard:** 🔴 (Software Master level! 🧙‍♂️)
-1. Install Scratch 🐱 and make a simple program (code it!)
+1. Install TurboWarp (like Scratch) 🐱 and make a simple program (code it!)
 2. Install Luanti ⛏️ and build something cool (creative mode!)
 3. Install a creative tool 🎨 and make a project with it (create!)
 4. Make a list 📝 of 10 programs you want to explore (wishlist!)

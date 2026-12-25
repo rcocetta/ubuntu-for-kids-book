@@ -34,7 +34,7 @@ Click on different things in the top bar:
 
 ![Applications menu showing available programs in a grid](../images/screenshots/chapter02-applications-menu.png)
 
-Click the Ubuntu logo (the orange circle with three white dots) at the bottom-left - it might say "Show Applications" when you hover over it. This opens your **Applications Menu** - it's like a giant toy box 🧸 where all your programs live!
+Click the Ubuntu logo (the white circle with three dots) at the bottom-left - it might say "Show Apps" when you hover over it. This opens your **Applications Menu** - it's like a giant toy box 🧸 where all your programs live!
 
 You can:
 - Scroll through all the apps 📜
@@ -43,7 +43,7 @@ You can:
 
 **Try This!** 🧮
 
-1. Click "Show Applications" 🔍
+1. Click "Show Apps" 🔍
 2. Type "calc" and press Enter ⌨️
 3. The Calculator app will open! 🎉
 4. Try doing some math (what's 123 + 456?) 🤔
@@ -62,7 +62,7 @@ Your computer organizes everything into **files** and **folders**, just like a r
 
 Let's open the Files app to explore:
 
-1. Click "Show Applications"
+1. Click "Show Apps"
 2. Click on "Files" (or type "files")
 
 ![Files app displaying standard folders like Documents, Downloads, Music, Pictures, and Videos](../images/screenshots/chapter02-files-folders.png)
@@ -116,7 +116,7 @@ We just used this! It helps you organize all your stuff 🗂️. Think of it as 
 - **Impress:** 🎤 For presentations (like PowerPoint - make slide shows!)
 - **Draw:** 🎨 For diagrams and flowcharts
 
-**📌 Note:** Some computers don't have LibreOffice, Rhythmbox or Videos yet. It depends on the choice made when Ubuntu was installed. Don't worry! You'll learn how to install them in [Chapter 5: Installing Software](05-installing-software.md).
+**📌 Note:** Some computers don't have LibreOffice, Rhythmbox or Video Player yet. It depends on the choice made when Ubuntu was installed. Don't worry! You'll learn how to install them in [Chapter 5: Installing Software](05-installing-software.md).
 
 We'll use these in Chapter 4 when we create things! 🚀
 
@@ -126,11 +126,11 @@ We'll use these in Chapter 4 when we create things! 🚀
 
 Play your music 🎶, organize songs into playlists 📝, and listen while you work! Perfect for jamming out to your favorite tunes! 🕺
 
-### Videos: Watch Movies 🎬🍿
+### Video Player: Watch Movies 🎬🍿
 
-![Videos app (Totem) video player interface](../images/screenshots/chapter02-videos.png)
+![Video Player app (Showtime) start screen](../images/screenshots/chapter02-videos.png)
 
-Also called Totem, this is your video player for watching movies 🎥 and videos! Movie night, anyone? 🌙
+Also called Showtime, this is your video player for watching movies 🎥 and videos! Movie night, anyone? 🌙
 
 ### Image Viewer: View Your Pictures 📷✨
 

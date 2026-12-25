@@ -13,15 +13,6 @@ The following SVG diagrams were created specifically for this book and are licen
 - `illustrations/browser-parts.svg` - Created for this book
 - `illustrations/terminal-command.svg` - Created for this book
 
-## Ubuntu Logo
-
-- **File:** `illustrations/ubuntu-logo.svg`
-- **Source:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ubuntu_logo_copyleft_1.svg)
-- **License:** Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
-- **Original:** https://upload.wikimedia.org/wikipedia/commons/9/9e/Ubuntu_logo_copyleft_1.svg
-- **Note:** Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.
-- **Usage:** Educational, non-commercial use in accordance with CC BY-SA 3.0
-
 ## Screenshots
 
 All Ubuntu, GNOME, and open-source application screenshots are taken from actual Ubuntu systems or sourced from Wikimedia Commons with proper attribution.
@@ -32,7 +23,7 @@ All Ubuntu, GNOME, and open-source application screenshots are taken from actual
 - LibreOffice (Mozilla Public License)
 - GIMP (GPL)
 - Files/Nautilus (GPL)
-- GNOME Terminal (GPL)
+- Ptyxis Terminal (GPL)
 - Ubuntu App Center (GPL)
 
 Screenshots of GPL-licensed software are permitted under fair use for educational purposes and to illustrate the software's functionality.

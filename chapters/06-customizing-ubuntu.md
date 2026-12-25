@@ -20,7 +20,7 @@ Your **wallpaper** (background image) is the first thing you see! 👀 Let's mak
 2. Choose "Change Background" 🎨
 3. Pick from the built-in options 📚, or...
 4. Click "Add Picture" 📸 to use your own photo!
-5. Click "Select" ✅ when you find one you like!
+5. Click "Open" ✅ when you find one you like!
 
 **Method 2: Settings Menu** ⚙️ (Full control!)
 
@@ -64,7 +64,7 @@ Want to make Ubuntu your favorite color?
 
 1. Open Settings
 2. Go to "Appearance"
-3. Look for the row of dots called "Color"
+3. Look for the row of dots called "Accent Color"
 4. Pick a color you like!
 
 ![Style and accent color choices in Appearance settings](../images/screenshots/chapter06-accent-colors.png)
@@ -88,10 +88,6 @@ This changes:
 - Click the power icon (top-right)
 - Use the brightness slider
 
-**Settings method:**
-1. Settings > Power
-2. Adjust "Screen Brightness"
-
 **Tip:** Dim the screen to save battery, brighten it in sunlight!
 
 ### Screen Resolution
@@ -109,7 +105,7 @@ Resolution is how many pixels (dots) fit on your screen. Higher = sharper!
 **Night Light** makes your screen warmer (more orange) at night to help you sleep better.
 
 1. Settings > Displays
-2. Turn on "Night Light"
+2. Click "Night Light" and turn it on
 3. Set the schedule (sunset to sunrise is good)
 
 **Why this helps:** Blue light from screens can make it harder to fall asleep. Night Light reduces blue light at night.
@@ -152,7 +148,7 @@ The **Dock** (the bar on the left with your favorite apps) can be customized!
 
 1. Open the app you want to add
 2. Right-click its icon in the Dock
-3. Choose "Pin to Dash"
+3. Choose "Pin to Dock"
 
 Now it stays in the Dock even when closed!
 
@@ -262,17 +258,17 @@ Control how your computer saves energy:
 
 How long before the screen turns off?
 
-1. Settings > Power
-2. Find "Screen Blank"
-3. Choose a time (5 minutes is good)
+1. Settings > Power > "Power Saving"
+2. Turn on "Automatic Screen Blank"
+3. Choose a time in "Delay" (5 minutes is good)
 
 ### Automatic Suspend
 
 Should your computer go to sleep automatically?
 
-1. Settings > Power
+1. Settings > Power > "Power Saving"
 2. Find "Automatic Suspend"
-3. Choose when (15-30 minutes is typical)
+3. Turn it on and choose when in "Delay" (15-30 minutes is typical)
 
 **Why this matters:**
 - Saves battery
@@ -321,7 +317,7 @@ Want to make your own shortcuts? You can!
 2. Scroll down to see all shortcuts
 3. Click "View and Customize Shortcuts"
 4. Click on any command to change its shortcut
-5. Or click "+" to add a new custom shortcut
+5. Or click "Custom Shortcuts" > "Add Shortcut…" to add a new custom shortcut
 
 ![Keyboard Shortcuts window with a list of categories](../images/screenshots/chapter06-keyboard-shortcuts.png)
 

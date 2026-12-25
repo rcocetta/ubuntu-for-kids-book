@@ -24,7 +24,7 @@ Creators have WAY more fun than consumers! 🎉 Plus, when you make something am
 
 Let's write something amazing! (Author mode activated! ✨):
 
-1. Click "Show Applications" 📱
+1. Click "Show Apps" 📱
 2. Type "writer" ⌨️ and open LibreOffice Writer
 3. Start typing! 🎯 (Your cursor is blinking - it's waiting for your brilliance!)
 
@@ -93,20 +93,20 @@ Make it look AMAZING with a title, colors 🌈, and good formatting! Show off yo
 
 ## Drawing and Art: GIMP and Drawing Apps 🎨🖌️
 
-Ubuntu has several apps for creating art! 🖼️ Time to become a digital artist! 👨‍🎨
+Ubuntu has several apps for creating art! 🖼️ Time to become a digital artist! 👨‍🎨 **You might need to install them first** 📥 (we'll learn how in Chapter 5).
 
 ### Drawing App (for Quick Sketches) ✏️
 
 ![Drawing app open with a blank canvas and drawing tools](../images/screenshots/chapter04-drawing-app.png)
 
-1. Open "Show Applications" 📱
+1. Open "Show Apps" 📱
 2. Search for "Drawing" 🔍
 3. Use the tools to draw! 🎨 (Your canvas awaits!)
 
 Tools you'll find (your art arsenal! 🛠️):
 - **Pencil:** ✏️ Freehand drawing (doodle time!)
 - **Shapes:** ⭕🔲🔺 Circles, rectangles, triangles (geometry art!)
-- **Fill Bucket:** 🪣 Fill an area with color (splash! 💦)
+- **Fill Bucket:** 🪣 Fill an area with color (splash! 💦) Turn it on first: ☰ > Preferences > Tools > tick "Paint"
 - **Text:** 📝 Add words (label your masterpiece!)
 - **Eraser:** 🧹 Fix mistakes (nobody's perfect!)
 
@@ -144,7 +144,7 @@ GIMP is a POWERFUL image editor! 💪 It's like Photoshop but FREE! 💰 (Profes
 
 ![OpenShot video editor interface showing project panel and preview](../images/screenshots/chapter04-openshot.png)
 
-Want to make videos like YouTubers? 📺 **OpenShot** is a video editor that comes with Ubuntu! You're about to become a filmmaker! 🎥 Lights, camera, ACTION! 🎬
+Want to make videos like YouTubers? 📺 **OpenShot** is a free video editor! **You might need to install it first** 📥 (we'll learn how in Chapter 5). You're about to become a filmmaker! 🎥 Lights, camera, ACTION! 🎬
 
 ### Video Editing Basics 📹
 
@@ -202,7 +202,7 @@ Make a 30-second video about your day (mini-movie time! 🎬):
 
 **Audacity** lets you record and edit audio! 🎧 Make podcasts 📻, record songs 🎤, or create sound effects! 🔊 You're about to become an audio producer! 🎵
 
-**You might need to install Audacity first** 📥 (we'll learn how in Chapter 5). For now, Ubuntu has a simple recorder (perfect for beginners! 🌟):
+**You might need to install Audacity first** 📥 (we'll learn how in Chapter 5). For now, there's a simple recorder called Sound Recorder (perfect for beginners! 🌟), which you might need to install too:
 
 1. Search for "Sound Recorder" 🔍
 2. Click Record 🔴 (GO!)
@@ -228,7 +228,7 @@ Record yourself (audio adventure! 🎙️):
 
 ### Creating Your First Slideshow 🎬
 
-1. Open "Show Applications" 📱
+1. Open "Show Apps" 📱
 2. Type "impress" ⌨️ and open it
 3. Choose a template 🎨 or start with a blank presentation (your stage awaits! 🎪)
 
@@ -389,6 +389,6 @@ The goal is to CREATE something that's uniquely YOURS! 💫 Something that didn'
 
 ---
 
-**What's Next:** 🚀 You've created AMAZING things with the programs that come with Ubuntu! 🎨✨ But what if you want MORE programs? 🤔 Even MORE creative tools? Even MORE possibilities? 💫 In Chapter 5, we'll learn how to install new software 📦 and build your perfect toolkit! Get ready to level up your computer! 🆙🎮
+**What's Next:** 🚀 You've created AMAZING things with these programs! 🎨✨ But what if you want MORE programs? 🤔 Even MORE creative tools? Even MORE possibilities? 💫 In Chapter 5, we'll learn how to install new software 📦 and build your perfect toolkit! Get ready to level up your computer! 🆙🎮
 
 [← Back to Chapter 3](03-the-internet.md) | [Continue to Chapter 5 →](05-installing-software.md)

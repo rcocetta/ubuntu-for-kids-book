@@ -13,14 +13,14 @@ Just take these screenshots. Press PrtSc (Print Screen) after each one. Files go
 
 ## Chapter 2 - Meet Ubuntu (14 screenshots)
 1. Clean desktop, default wallpaper
-2. Click 9 dots → show Applications menu
+2. Click the Ubuntu logo → show Applications menu
 3. Open Files app
 4. Files showing Home folders (Documents, Downloads, etc)
 5. Right-click in Files → New Folder dialog
 6. Firefox at ubuntu.com
 7. LibreOffice Writer blank
 8. Rhythmbox
-9. Videos app
+9. Video Player app
 10. Image Viewer app
 11. Text Editor
 12. Settings → About
@@ -50,11 +50,11 @@ Just take these screenshots. Press PrtSc (Print Screen) after each one. Files go
 12. Calc with sample data (Item/Cost columns, a few rows, =SUM formula)
 
 ## Chapter 5 - Installing Software (5 screenshots)
-1. Ubuntu Software main page
-2. Ubuntu Software showing categories
+1. App Center main page
+2. App Center showing categories
 3. Search "supertux" → show its page
 4. Install an app → capture progress bar
-5. Find installed app → show Remove button
+5. Find installed app → show Uninstall button
 
 ## Chapter 6 - Customizing (11 screenshots)
 1. Settings → Appearance → Background
@@ -66,7 +66,7 @@ Just take these screenshots. Press PrtSc (Print Screen) after each one. Files go
 7. GNOME Tweaks (if installed)
 8. Settings → Bluetooth
 9. Settings → About (device name visible)
-10. Settings → Users (profile picture)
+10. Settings → System → Users (profile picture)
 11. Settings → Keyboard → Shortcuts
 
 ## Chapter 7 - Terminal (5 screenshots)
@@ -79,7 +79,7 @@ Just take these screenshots. Press PrtSc (Print Screen) after each one. Files go
 ## Chapter 8 - Troubleshooting (5 screenshots)
 1. Disconnect WiFi → screenshot top bar
 2. Try opening fake file → error dialog
-3. System Monitor → Resources tab
+3. Resources → Processor page
 4. Settings → Sound
 5. Right-click file → Open With dialog
 

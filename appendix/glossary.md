@@ -12,7 +12,7 @@ This glossary defines all the technical terms used in this book. Terms are organ
 
 **Application (App):** A program you use to do something. Examples: Firefox (web browser), Calculator, LibreOffice (word processor).
 
-**Application Menu:** The menu showing all installed programs. Click the grid of 9 dots to open it.
+**Application Menu:** The menu showing all installed programs. Click the Ubuntu logo at the bottom of the Dock to open it.
 
 **Arch Linux:** An advanced Linux distribution that you build yourself. Not for beginners, but great for learning.
 
@@ -200,7 +200,7 @@ This glossary defines all the technical terms used in this book. Terms are organ
 
 ## P
 
-**Package:** Softwarethat's been packaged for easy installation. Ubuntu uses .deb packages.
+**Package:** Software that's been packaged for easy installation. Ubuntu uses .deb packages.
 
 **Package Manager:** Software that installs, updates, and removes other software. Ubuntu uses APT.
 

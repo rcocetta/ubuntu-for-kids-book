@@ -1,7 +1,5 @@
 # Ubuntu for Kids: Your Computer, Your Superpower
 
-![Ubuntu Logo](images/illustrations/ubuntu-logo.svg)
-
 A Creative Commons book teaching 9-year-olds how to use Ubuntu Linux.
 
 *Ubuntu and the Ubuntu logo are trademarks of Canonical Ltd.*
@@ -21,7 +19,7 @@ This book transforms the Ubuntu laptop from an ignored device into a superpower 
 
 ## Book Structure
 
-This edition covers **Ubuntu 24.04 LTS**.
+This edition covers **Ubuntu 26.04 LTS**.
 
 - **[Introduction](00-introduction.md):** Why this book exists and what you'll learn
 - **[Chapter 1: What Is a Computer?](chapters/01-what-is-a-computer.md)**
