@@ -369,7 +369,7 @@ Disadvantages:
 ## Resources
 
 **Official Ubuntu Help:**
-- help.ubuntu.com
+- ubuntu.com/desktop/docs
 - ubuntu.com/tutorials
 
 **Community Help:**
