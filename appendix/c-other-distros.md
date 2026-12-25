@@ -76,6 +76,23 @@ Ubuntu has "flavors" - official variants with different desktops:
 - Modern and sleek
 - Good for: People who want something stylish
 
+### Ubuntu Cinnamon
+
+- Desktop: Cinnamon (the one Linux Mint uses)
+- Traditional layout
+- Good for: People who are used to Windows
+
+### Ubuntu Unity
+
+- Desktop: Unity, which Ubuntu used before GNOME
+- Good for: People who miss the older Ubuntu look
+
+### Ubuntu Kylin
+
+- Desktop: UKUI
+- Made for people in China
+- Good for: People who use their computer in Chinese
+
 **Try them!** They're all Ubuntu underneath, just different looks and default apps.
 
 ## Popular Beginner-Friendly Distros
@@ -259,6 +276,7 @@ Used by Edward Snowden!
 - **Learning-focused**
 - **Code-themed interface**
 - **Projects and challenges**
+- **Note:** Kano OS doesn't seem to be updated anymore
 
 **Full disclosure:** The author of this book worked at Kano Computing!
 
@@ -273,9 +291,10 @@ These aren't for kids, but good to know they exist:
 - **Very stable**
 - **Industry standard**
 
-### CentOS / Rocky Linux / Alma Linux
+### Rocky Linux / AlmaLinux
 
 - **Free versions:** Similar to RHEL
+- **Replaced:** CentOS Linux, which has ended
 - **For:** Servers
 - **Very stable**
 

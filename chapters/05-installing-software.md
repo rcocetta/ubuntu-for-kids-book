@@ -105,7 +105,7 @@ Here are some programs kids LOVE! 💖 Try installing a few! (Software shopping 
 
 ### Creative Software 🎨✨ (Unleash your inner artist! 🖌️)
 
-**Scratch** 🐱 (visual programming) - search for **TurboWarp**, which works like Scratch
+**Scratch** 🐱 (visual programming) - nothing to install! Open Firefox and go to `scratch.mit.edu`
 - Learn to code by making games 🎮 (code + games = FUN!)
 - Drag and drop blocks to program 🧩 (no typing required!)
 - Perfect for beginners! 🌟 (start your coding journey!)
@@ -218,7 +218,7 @@ With thousands of options, how do you decide? Ask yourself:
 
 **What do I want to DO?**
 - Make videos? Try OpenShot or Kdenlive
-- Learn coding? Install TurboWarp (it works like Scratch)
+- Learn coding? Try Scratch at `scratch.mit.edu` (it runs in Firefox)
 - Play games? Start with SuperTux or Luanti
 
 **Read the description!**
@@ -314,7 +314,7 @@ Think about what you want to do with your computer, then:
 
 **Hey Kids!** If you want to install games, make sure to ask your parents first. Some families have rules about gaming, and that's okay. Show them what you want to install so they can decide if it's appropriate.
 
-**Hey Parents!** Ubuntu's App Center is curated and safe. All the games mentioned in this chapter are age-appropriate, open-source, and free. That said, your child should still ask permission before installing anything.
+**Hey Parents!** The App Center is a much safer place to get programs than random websites, but it isn't a children's store. Anyone can publish an app there, and not every publisher has been verified. All the games mentioned in this chapter are age-appropriate, open-source, and free. For anything else, look at the app's page together first: check who published it, and read the description. Your child should always ask permission before installing anything.
 
 ## What You Learned 📝🎓
 
@@ -341,7 +341,7 @@ You're officially a software installer now! 🏆 Here's your new knowledge:
 4. Organize your Applications menu 📱 (clean and organized!)
 
 **Hard:** 🔴 (Software Master level! 🧙‍♂️)
-1. Install TurboWarp (like Scratch) 🐱 and make a simple program (code it!)
+1. Open Scratch 🐱 in Firefox (`scratch.mit.edu`) and make a simple program (code it!)
 2. Install Luanti ⛏️ and build something cool (creative mode!)
 3. Install a creative tool 🎨 and make a project with it (create!)
 4. Make a list 📝 of 10 programs you want to explore (wishlist!)
