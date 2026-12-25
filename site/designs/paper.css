@@ -1,0 +1,52 @@
+/* Paper: folded paper in Ubuntu colors, with big colored bands. */
+/* The orange behind white text is a little darker than Ubuntu's, so that it stays easy to read. */
+:root{--bg:#fff;--band:#C2400E;--soft:#FBE9E1;--w:720px;--side:max(24px,calc(50% - 562px))}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1a1c;--soft:#3a2921}}
+body{background:var(--bg);overflow-x:hidden}
+.dock,.side,.tb,.bat,.hero .ico,.pre,.emo{display:none}
+
+.bar{background:var(--band);color:#fff;padding:18px var(--side) 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-weight:700;font-size:1.1rem}
+.bar a{color:#fff}.bar .bn{margin-left:auto}
+.bar :focus-visible,.hero :focus-visible,.part :focus-visible,.try :focus-visible,.ft :focus-visible{outline-color:#fff}
+
+.hero,.home .intro{background:var(--band);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(118deg,#0000 62%,#8f2a2a40 62.1% 76%,#8f2a2a70 76.1%)}
+.hw{position:relative;max-width:1180px;margin:auto;padding:28px 28px 0;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:20px}
+.hero h1{font-size:clamp(2.6rem,6.5vw,5.6rem);font-weight:800;line-height:1;letter-spacing:-.03em;padding:3vw 0 5vw;overflow-wrap:anywhere}
+.art{display:block;width:100%;max-height:440px;margin-bottom:-18px}
+.art.big{font-size:clamp(7rem,17vw,13rem);line-height:1.2;text-align:center;margin:0;padding-bottom:20px}
+
+.sec>*{width:min(var(--w),calc(100% - 48px));margin-left:auto;margin-right:auto}
+.sec>ul,.sec>ol{padding-left:1.4em}
+.sec h2{font-size:clamp(2rem,4.6vw,3.1rem);font-weight:800;letter-spacing:-.02em;color:var(--head);margin-top:4.5rem;margin-bottom:1.4rem}
+.lead{font-size:1.4rem;padding-top:2rem}
+.sec h3{font-size:1.6rem;margin-top:2em;margin-bottom:.4em}
+.sec>figure{width:min(900px,calc(100% - 48px));margin-top:2rem;margin-bottom:1.6rem}
+.sec>.try{width:100%;margin:3.2rem 0;padding:64px 0 68px;background:var(--aub);color:#fff;clip-path:polygon(0 34px,100% 0,100% calc(100% - 34px),0 100%);--link:#ffd0bd;--code:#fff;--codeink:#2C001E}
+.try>*{width:min(720px,calc(100% - 48px));margin-left:auto;margin-right:auto}
+.try h3{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;margin-top:0}.try>ol,.try>ul{font-size:1.25rem}
+.sec.challenge{background:var(--soft);margin-top:5rem;padding:1px 0 4rem}
+.tip{font-weight:700;color:var(--head)}
+.pn{width:min(720px,calc(100% - 48px));margin:0 auto;padding:3rem 0 5rem}.pn a{display:block;margin:.6em 0}.pn .go{font-size:1.9rem;font-weight:800;line-height:1.15}
+
+.ft{background:var(--dark);color:#fff}.ft a{color:#fff}
+
+.home .intro{padding:30px var(--side) 0;display:grid;grid-template-columns:1.35fr 1fr;column-gap:20px}
+.home h1{font-size:clamp(2.9rem,8vw,6.6rem);font-weight:800;line-height:.95;letter-spacing:-.03em;align-self:end}
+.home .pit{font-size:1.4rem;font-weight:600;max-width:26em;margin-bottom:5vw}
+.home .art{grid-column:2;grid-row:1/3;align-self:end;max-height:520px;margin-bottom:-22px}
+.part{color:#fff;padding:54px var(--side) 62px}.part h2{font-size:1.5rem;font-weight:600;margin-bottom:.8em}
+.p0{background:var(--aub)}.p1{background:var(--mid)}.p2{background:#451038}.p3{background:var(--dark)}.p4{background:#5E2750}.p5{background:var(--aub)}
+.part+.part{margin-top:-28px;clip-path:polygon(0 28px,100% 0,100% 100%,0 100%);padding-top:82px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px 44px}
+.app{color:#fff;display:block}
+.app .e{float:left;font-size:2.6rem;line-height:1;margin-right:.3em}
+.app strong{display:block;font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.05;font-weight:800;margin-bottom:.25em}
+.app:hover strong{text-decoration:underline;text-decoration-thickness:4px}
+.app .cn{display:none}.app .ds{display:block;clear:left}
+
+@media(max-width:760px){
+ .hw,.two,.home .intro{grid-template-columns:minmax(0,1fr)}
+ .hero h1{padding:0}.art{max-height:240px}
+ .home .art{grid-column:1;grid-row:auto}
+}

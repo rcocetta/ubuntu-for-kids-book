@@ -1,0 +1,59 @@
+/* Desktop: the book is an Ubuntu desktop. Chapters are apps and the Dock moves between them. */
+body{background:var(--dark);min-height:100vh;padding:34px 0 0 84px}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:
+ conic-gradient(from 215deg at 72% 38%,#C7410F 0 22deg,#a5313a 22deg 48deg,#8f2a5c 48deg 95deg,#5E2750 95deg 150deg,#3d0c33 150deg 230deg,#77216F 230deg 300deg,#95305a 300deg 360deg)}
+:root{--paper:#fff;--frame:#ebebeb;--line:#d5d5d5}
+@media(prefers-color-scheme:dark){:root{--paper:#242424;--frame:#303030;--line:#454545}}
+
+/* Keeps headings and focused links clear of the top bar and the Dock. */
+html{scroll-padding:50px 0 16px}
+.home :focus-visible{outline-color:#fff}
+
+.bar{position:fixed;inset:0 0 auto 0;height:34px;background:#1b1b1b;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 14px;font-size:.92rem;font-weight:600;z-index:20}
+.bar a{color:#fff;text-decoration:none;white-space:nowrap}.bar .bn{display:none}.sw{margin-left:auto}
+.bat{display:flex;gap:8px;align-items:center;min-width:104px;justify-content:flex-end}body.contents .bat{display:none}
+.cell{width:34px;height:15px;border:2px solid #fff;border-radius:4px;padding:1px}.cell i{display:block;height:100%;width:0;background:var(--orange);border-radius:1px}
+
+.dock{position:fixed;left:0;top:34px;bottom:0;width:72px;background:#1b1b1bcc;display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 0;z-index:15;overflow-y:auto;scrollbar-width:none}
+.dock a{flex:none;width:46px;height:46px;border-radius:12px;background:#fff;color:#000;display:grid;place-items:center;font-size:1.5rem;text-decoration:none;position:relative;transition:transform .15s}
+.dock a:hover{transform:scale(1.1)}.dock a.on:before{content:"";position:absolute;left:-10px;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.dock a.on{box-shadow:0 0 0 3px var(--orange)}
+.dock .sep{flex:none;width:40px;height:1px;background:#777}
+.dock .all{margin-top:auto;background:none}.dots{display:grid;grid-template-columns:repeat(3,7px);gap:5px}.dots i{height:7px;border-radius:2px;background:#fff}
+.side{display:none}
+
+.win{max-width:920px;margin:34px auto 20px;background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 18px 50px #0009}
+.tb{height:48px;background:var(--frame);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-weight:700;padding:0 12px}
+.tb span{grid-column:2}.tb a{justify-self:end;grid-column:3;width:28px;height:28px;border-radius:50%;background:#dadada;display:grid;place-items:center;text-decoration:none;color:#222;font-weight:400}
+.hero{padding:clamp(24px,5vw,60px) clamp(24px,5vw,60px) 0}.hero .art,.hero .ico{display:none}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;color:var(--head)}
+.chap .hero .pre{display:none}
+.in{padding:0 clamp(24px,5vw,60px) clamp(24px,5vw,60px)}
+
+.sec{margin-top:3.2rem}.lead{margin-top:1rem;font-size:1.25rem}
+.sec h2{font-size:1.95rem;color:var(--head);margin-bottom:.6em}.sec h3{font-size:1.35rem;margin:1.6em 0 .4em}
+.try{background:var(--mid);color:#fff;border-radius:12px;padding:1.3em 1.6em;margin:1.8em 0;--link:#ffd0bd;--code:#fff;--codeink:#2C001E}
+.try h3{margin:0 0 .4em!important;font-size:1.5rem}
+.tip{border-left:6px solid var(--orange);padding-left:1em}
+.pn{display:flex;justify-content:space-between;align-items:center;gap:1em;margin-top:3em;flex-wrap:wrap}
+.pn .go{margin-left:auto;background:var(--deep);color:#fff;padding:.7em 1.2em;border-radius:8px;text-decoration:none;font-weight:700}
+
+.ft{color:#fff;background:#1b1b1be6;max-width:920px;margin:0 auto 24px;border-radius:14px}.ft a{color:#fff}
+
+main.home{max-width:1080px;margin:0 auto;padding:clamp(26px,6vh,70px) 24px;color:#fff}
+.home h1{font-size:clamp(2.6rem,6.5vw,5rem);font-weight:800;letter-spacing:-.02em}.home .pit{font-size:1.35rem;max-width:36em}
+.home .art,.home h2,.home .ds{display:none}
+.parts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:2.5rem}.part,.two{display:contents}
+.app{color:#fff;text-align:center;padding:16px 8px;border-radius:18px;line-height:1.3}.app:hover{background:#ffffff26}
+.app .e{display:grid;place-items:center;width:104px;height:104px;margin:0 auto 12px;background:#fff;color:#000;border-radius:26px;font-size:3.5rem}
+.app strong{display:block;font-weight:600}.app .cn{font-size:.95rem}
+
+@media(max-width:860px){.parts{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){
+ html{scroll-padding-bottom:84px}
+ body{padding:34px 0 68px}
+ .dock{top:auto;right:0;width:auto;height:68px;flex-direction:row;overflow:auto hidden;padding:0 10px;background:#1b1b1b}
+ .dock .sep{width:1px;height:40px}.dock a.on:before{display:none}.dock .all{margin:0 0 0 auto}
+ .win{margin:0;border-radius:0}.ft{margin:0;border-radius:0}.parts{grid-template-columns:repeat(2,1fr)}
+ .bat .pct{display:none}.bat{min-width:0}
+}
