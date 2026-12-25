@@ -25,6 +25,15 @@ You have three options:
 
 **Ask an adult before deleting Windows!** Many people prefer dual boot.
 
+**Dual boot and BitLocker (for the adult):** Many Windows computers lock their disk with something called BitLocker (or "Device encryption"). Ubuntu can't be installed alongside Windows until it is turned off. Before you start:
+
+1. Back up your important files
+2. Save your BitLocker recovery key somewhere that is not on this computer
+3. Turn off BitLocker in Windows and wait for it to finish (this can take a long time)
+4. Restart Windows and check that your files are still there
+
+Ubuntu has a guide: search for "Ubuntu turn off BitLocker in Windows". Some versions of Windows may not let you turn BitLocker on again later.
+
 ## Getting Ubuntu
 
 ### Step 1: Download Ubuntu
@@ -145,6 +154,7 @@ If you are asked how to install Ubuntu, keep "Interactive installation". Then ch
 - Keep Windows AND install Ubuntu
 - Choose which OS at startup
 - Both operating systems share the hard drive
+- If the installer mentions BitLocker, stop and see "Before You Install" above
 
 **Manual installation:**
 - Advanced option for manual partitioning

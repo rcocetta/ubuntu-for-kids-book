@@ -392,21 +392,28 @@ sl
 
 A train drives across your screen! (This is a joke - people who type `sl` instead of `ls` get a train)
 
-### fortune - Random Quotes
+### Random Jokes - Make Your Own!
 
+Put some jokes in a file, one on each line:
 ```bash
-sudo apt install fortune
-fortune
+echo "What do you call a sleeping dinosaur? A dino-snore!" >> jokes.txt
+echo "Why did the computer go to the doctor? It had a virus!" >> jokes.txt
+echo "What is a computer's favorite snack? Microchips!" >> jokes.txt
 ```
 
-Get random quotes and sayings!
+The `>>` adds a new line to the end of the file. Add as many jokes as you like!
+
+Now pick one at random:
+```bash
+shuf -n 1 jokes.txt
+```
 
 Combine it with cowsay:
 ```bash
-fortune | cowsay
+shuf -n 1 jokes.txt | cowsay
 ```
 
-The cow tells you a random quote!
+The cow tells you a random joke!
 
 ### bastet - Tetris
 
@@ -523,7 +530,7 @@ You're now a Terminal wizard! 🧙‍♂️⚡ Here's your magical knowledge:
 **Easy:** 🟢 (Terminal Novice level! 🌱)
 1. Open Terminal 💻 and navigate to three different folders 📁📁📁
 2. Create a test folder 📂 with 3 text files 📝 in it (practice!)
-3. Install and play a Terminal game 🎮 (sl 🚂, fortune 🔮, ninvaders 👾)
+3. Install and play a Terminal game 🎮 (sl 🚂, bastet 🧱, ninvaders 👾)
 
 **Medium:** 🟡 (Terminal Ninja level! 🥋)
 1. Create a complete folder structure 🗂️ for organizing something (music 🎵, photos 📸, etc.)
